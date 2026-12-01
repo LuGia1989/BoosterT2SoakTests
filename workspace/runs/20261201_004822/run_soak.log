@@ -1,0 +1,56 @@
+NOTE: --no-sensors: no sensor test, so no sensors phase and no sensor load in combined.
+ROS 2 / booster_interface not available (No module named 'booster_interface'); logging system.csv only.
+Logging to runs/20261201_004822   cores: 14   thermal zones: 5   GPU source: nvidia-smi   robot: no
+
+=================== phase: baseline  (120 s) ===================
+
+=================== phase: starting  (about 20 s) ===================
+
+=================== phase: combined  (21600 s) ===================
++ stress-ng --cpu 14 --cpu-method matrixprod --cpu-load 100 --timeout 21600s --metrics-brief
+Memory: 116594 MB free, filling 112498 MB with 4 workers, leaving 4 GB.
++ stress-ng --vm 1 --vm-bytes 28124m --vm-keep --oomable --timeout 21600s
++ stress-ng --vm 1 --vm-bytes 28124m --vm-keep --oomable --timeout 21600s
++ stress-ng --vm 1 --vm-bytes 28124m --vm-keep --oomable --timeout 21600s
++ stress-ng --vm 1 --vm-bytes 28124m --vm-keep --oomable --timeout 21600s
+stress-ng: info:  [250369] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [250372] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [250373] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [250374] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [250375] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [250369] dispatching hogs: 14 cpu
+stress-ng: info:  [250372] dispatching hogs: 1 vm
+stress-ng: info:  [250373] dispatching hogs: 1 vm
+stress-ng: info:  [250374] dispatching hogs: 1 vm
+stress-ng: info:  [250375] dispatching hogs: 1 vm
+
+Interrupted: stopping every load.
+Logger stopped after 216 s.
+stress-ng: info:  [250372] skipped: 0
+stress-ng: info:  [250372] passed: 0
+stress-ng: info:  [250372] failed: 0
+stress-ng: info:  [250372] metrics untrustworthy: 0
+stress-ng: info:  [250372] successful run completed in 1 min, 26.12 secs
+stress-ng: info:  [250374] skipped: 0
+stress-ng: info:  [250374] passed: 0
+stress-ng: info:  [250374] failed: 0
+stress-ng: info:  [250374] metrics untrustworthy: 0
+stress-ng: info:  [250374] successful run completed in 1 min, 26.13 secs
+stress-ng: info:  [250373] skipped: 0
+stress-ng: info:  [250373] passed: 0
+stress-ng: info:  [250373] failed: 0
+stress-ng: info:  [250373] metrics untrustworthy: 0
+stress-ng: info:  [250373] successful run completed in 1 min, 26.13 secs
+stress-ng: metrc: [250369] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [250369]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [250369] cpu               71567     86.11    877.77      0.31       831.15          81.50
+stress-ng: info:  [250369] skipped: 0
+stress-ng: info:  [250369] passed: 0
+stress-ng: info:  [250369] failed: 0
+stress-ng: info:  [250369] metrics untrustworthy: 0
+stress-ng: info:  [250369] successful run completed in 1 min, 26.14 secs
+stress-ng: info:  [250375] skipped: 0
+stress-ng: info:  [250375] passed: 0
+stress-ng: info:  [250375] failed: 0
+stress-ng: info:  [250375] metrics untrustworthy: 0
+stress-ng: info:  [250375] successful run completed in 1 min, 26.57 secs

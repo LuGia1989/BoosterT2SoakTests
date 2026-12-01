@@ -1,0 +1,28 @@
+GPU: NVIDIA Thor
+Holding 4.0 GiB. Matrix 4096x4096, conv input 8x32x256x256. Running 270 s.
+[     5s]    325.2 it/s    100% of peak
+[    10s]    287.6 it/s     88% of peak
+[    15s]    306.8 it/s     94% of peak
+[    20s]    321.9 it/s     99% of peak
+[    25s]    318.1 it/s     98% of peak
+[    30s]    314.1 it/s     97% of peak
+[    35s]    315.0 it/s     97% of peak
+[    40s]    310.5 it/s     95% of peak
+[    45s]    304.6 it/s     94% of peak
+[    50s]    278.8 it/s     86% of peak
+[    55s]    303.8 it/s     93% of peak
+[    60s]    301.3 it/s     93% of peak
+[    65s]    324.3 it/s    100% of peak
+[    70s]    319.7 it/s     98% of peak
+[    75s]    305.1 it/s     94% of peak
+[    80s]    302.9 it/s     93% of peak
+[    85s]    294.3 it/s     91% of peak
+[    90s]    289.0 it/s     89% of peak
+[    95s]    287.0 it/s     88% of peak
+[   100s]    293.1 it/s     90% of peak
+[   105s]    295.2 it/s     91% of peak
+[   110s]    296.9 it/s     91% of peak
+[   115s]    287.9 it/s     89% of peak
+[   120s]    290.6 it/s     89% of peak
+[   125s]    291.0 it/s     90% of peak
+GPU load finished.

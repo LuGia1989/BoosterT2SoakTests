@@ -1,0 +1,120 @@
+NOTE: added a 60 s sensors phase before combined, as the reference for the sensor rates under load.
+ROS 2 / booster_interface not available (No module named 'booster_interface'); logging system.csv only.
+Logging to runs/20261119_062903   cores: 14   thermal zones: 5   GPU source: nvidia-smi   robot: no
+
+=================== phase: baseline  (120 s) ===================
+
+=================== phase: sensors  (60 s) ===================
+Subscribed to 2 topics.
+
+[     5s] phase=sensors  total 7.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.4    7.00      34     0.8
+  /imu                                         200.0    0.00       7       -
+
+[    10s] phase=sensors  total 7.0 MB/s  sensor_load busy 12%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.2    6.95      33     0.8
+  /imu                                         200.1    0.00       6       -
+
+[    15s] phase=sensors  total 7.0 MB/s  sensor_load busy 12%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.4    7.00      33     0.8
+  /imu                                         200.0    0.00       6       -
+
+[    20s] phase=sensors  total 7.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.2    6.95      34     0.9
+  /imu                                         200.0    0.00       6       -
+
+[    25s] phase=sensors  total 7.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.4    7.00      34     0.9
+  /imu                                         200.0    0.00       6       -
+
+[    30s] phase=sensors  total 7.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.2    6.96      34     0.8
+  /imu                                         200.0    0.00       6       -
+
+[    35s] phase=sensors  total 7.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.4    7.00      34     0.9
+  /imu                                         200.0    0.00       6       -
+
+[    40s] phase=sensors  total 7.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.4    7.00      34     0.9
+  /imu                                         200.0    0.00       6       -
+
+[    45s] phase=sensors  total 7.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.2    6.95      33     0.8
+  /imu                                         200.0    0.00       6       -
+
+[    50s] phase=sensors  total 7.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.4    7.00      34     0.8
+  /imu                                         200.0    0.00       6       -
+
+[    55s] phase=sensors  total 7.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.4    7.00      34     0.9
+  /imu                                         199.8    0.00       6       -
+
+[    60s] phase=sensors  total 7.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.2    6.95      33     0.8
+  /imu                                         200.2    0.00       7       -
+
+=================== phase: starting  (about 20 s) ===================
+
+=================== phase: combined  (600 s) ===================
++ stress-ng --cpu 14 --cpu-method matrixprod --cpu-load 100 --timeout 600s --metrics-brief
+Memory: 116969 MB free, filling 112873 MB with 4 workers, leaving 4 GB.
++ stress-ng --vm 1 --vm-bytes 28218m --vm-keep --oomable --timeout 600s
++ stress-ng --vm 1 --vm-bytes 28218m --vm-keep --oomable --timeout 600s
++ stress-ng --vm 1 --vm-bytes 28218m --vm-keep --oomable --timeout 600s
++ stress-ng --vm 1 --vm-bytes 28218m --vm-keep --oomable --timeout 600s
+stress-ng: info:  [21591] setting to a 10 mins, 0 secs run per stressor
+stress-ng: info:  [21597] setting to a 10 mins, 0 secs run per stressor
+stress-ng: info:  [21594] setting to a 10 mins, 0 secs run per stressor
+stress-ng: info:  [21595] setting to a 10 mins, 0 secs run per stressor
+stress-ng: info:  [21596] setting to a 10 mins, 0 secs run per stressor
+stress-ng: info:  [21591] dispatching hogs: 14 cpu
+stress-ng: info:  [21597] dispatching hogs: 1 vm
+stress-ng: info:  [21594] dispatching hogs: 1 vm
+stress-ng: info:  [21595] dispatching hogs: 1 vm
+stress-ng: info:  [21596] dispatching hogs: 1 vm
+stress-ng: warn:  [21612] vm: WARNING: finished prematurely after just 8 mins, 1.03 secs
+stress-ng: info:  [21597] skipped: 0
+stress-ng: info:  [21597] passed: 1: vm (1)
+stress-ng: info:  [21597] failed: 0
+stress-ng: info:  [21597] metrics untrustworthy: 0
+stress-ng: info:  [21597] successful run completed in 8 mins, 0.53 secs
+
+Interrupted: stopping every load.
+Logger stopped after 701 s.
+stress-ng: metrc: [21591] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [21591]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [21591] cpu              382342    502.59   5254.10      1.28       760.74          72.75
+stress-ng: info:  [21591] skipped: 0
+stress-ng: info:  [21591] passed: 0
+stress-ng: info:  [21591] failed: 0
+stress-ng: info:  [21591] metrics untrustworthy: 0
+stress-ng: info:  [21591] successful run completed in 8 mins, 22.64 secs
+stress-ng: info:  [21595] skipped: 0
+stress-ng: info:  [21595] passed: 0
+stress-ng: info:  [21595] failed: 0
+stress-ng: info:  [21595] metrics untrustworthy: 0
+stress-ng: info:  [21595] successful run completed in 8 mins, 23.05 secs
+stress-ng: info:  [21596] skipped: 0
+stress-ng: info:  [21596] passed: 0
+stress-ng: info:  [21596] failed: 0
+stress-ng: info:  [21596] metrics untrustworthy: 0
+stress-ng: info:  [21596] successful run completed in 8 mins, 24.16 secs
+stress-ng: info:  [21594] skipped: 0
+stress-ng: info:  [21594] passed: 0
+stress-ng: info:  [21594] failed: 0
+stress-ng: info:  [21594] metrics untrustworthy: 0
+stress-ng: info:  [21594] successful run completed in 8 mins, 26.61 secs

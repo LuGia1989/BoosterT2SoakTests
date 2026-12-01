@@ -1,0 +1,512 @@
+ROS 2 / booster_interface not available (No module named 'booster_interface'); logging system.csv only.
+Logging to runs/20261129_071150   cores: 14   thermal zones: 5   GPU source: nvidia-smi   robot: no
+
+=================== phase: baseline  (120 s) ===================
+
+=================== phase: cpu  (300 s) ===================
++ stress-ng --cpu 14 --cpu-method matrixprod --cpu-load 100 --timeout 300s --metrics-brief
+stress-ng: info:  [42056] setting to a 5 mins, 0 secs run per stressor
+stress-ng: info:  [42056] dispatching hogs: 14 cpu
+stress-ng: metrc: [42056] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [42056]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [42056] cpu              341676    300.04   4124.36      0.79      1138.78          82.83
+stress-ng: info:  [42056] skipped: 0
+stress-ng: info:  [42056] passed: 14: cpu (14)
+stress-ng: info:  [42056] failed: 0
+stress-ng: info:  [42056] metrics untrustworthy: 0
+stress-ng: info:  [42056] successful run completed in 5 mins, 0.07 secs
+
+=================== phase: memory  (300 s) ===================
+Memory: 121954 MB free, filling 117858 MB with 4 workers, leaving 4 GB.
++ stress-ng --vm 1 --vm-bytes 29464m --vm-keep --oomable --timeout 300s
++ stress-ng --vm 1 --vm-bytes 29464m --vm-keep --oomable --timeout 300s
++ stress-ng --vm 1 --vm-bytes 29464m --vm-keep --oomable --timeout 300s
++ stress-ng --vm 1 --vm-bytes 29464m --vm-keep --oomable --timeout 300s
+stress-ng: info:  [42971] setting to a 5 mins, 0 secs run per stressor
+stress-ng: info:  [42972] setting to a 5 mins, 0 secs run per stressor
+stress-ng: info:  [42970] setting to a 5 mins, 0 secs run per stressor
+stress-ng: info:  [42973] setting to a 5 mins, 0 secs run per stressor
+stress-ng: info:  [42973] dispatching hogs: 1 vm
+stress-ng: info:  [42971] dispatching hogs: 1 vm
+stress-ng: info:  [42972] dispatching hogs: 1 vm
+stress-ng: info:  [42970] dispatching hogs: 1 vm
+stress-ng: info:  [42973] skipped: 0
+stress-ng: info:  [42971] skipped: 0
+stress-ng: info:  [42970] skipped: 0
+stress-ng: info:  [42973] passed: 1: vm (1)
+stress-ng: info:  [42971] passed: 1: vm (1)
+stress-ng: info:  [42970] passed: 1: vm (1)
+stress-ng: info:  [42973] failed: 0
+stress-ng: info:  [42971] failed: 0
+stress-ng: info:  [42970] failed: 0
+stress-ng: info:  [42973] metrics untrustworthy: 0
+stress-ng: info:  [42971] metrics untrustworthy: 0
+stress-ng: info:  [42970] metrics untrustworthy: 0
+stress-ng: info:  [42973] successful run completed in 5 mins, 0.08 secs
+stress-ng: info:  [42971] successful run completed in 5 mins, 0.08 secs
+stress-ng: info:  [42970] successful run completed in 5 mins, 0.08 secs
+stress-ng: info:  [42972] skipped: 0
+stress-ng: info:  [42972] passed: 1: vm (1)
+stress-ng: info:  [42972] failed: 0
+stress-ng: info:  [42972] metrics untrustworthy: 0
+stress-ng: info:  [42972] successful run completed in 5 mins, 1.64 secs
+
+=================== phase: gpu  (300 s) ===================
+GPU: NVIDIA Thor
+Holding 4.0 GiB. Matrix 4096x4096, conv input 8x32x256x256. Running 300 s.
+[     5s]    327.4 it/s    100% of peak
+[    10s]    346.3 it/s    100% of peak
+[    15s]    343.6 it/s     99% of peak
+[    20s]    343.5 it/s     99% of peak
+[    25s]    347.1 it/s    100% of peak
+[    30s]    346.1 it/s    100% of peak
+[    35s]    348.5 it/s    100% of peak
+[    40s]    346.9 it/s    100% of peak
+[    45s]    344.2 it/s     99% of peak
+[    50s]    343.3 it/s     99% of peak
+[    55s]    342.7 it/s     98% of peak
+[    60s]    343.6 it/s     99% of peak
+[    65s]    341.7 it/s     98% of peak
+[    70s]    348.1 it/s    100% of peak
+[    75s]    347.3 it/s    100% of peak
+[    80s]    345.1 it/s     99% of peak
+[    85s]    349.3 it/s    100% of peak
+[    90s]    349.2 it/s    100% of peak
+[    95s]    349.2 it/s    100% of peak
+[   100s]    347.8 it/s    100% of peak
+[   105s]    349.1 it/s    100% of peak
+[   110s]    348.6 it/s    100% of peak
+[   115s]    345.0 it/s     99% of peak
+[   120s]    341.9 it/s     98% of peak
+[   125s]    346.6 it/s     99% of peak
+[   130s]    340.9 it/s     98% of peak
+[   135s]    341.0 it/s     98% of peak
+[   140s]    343.2 it/s     98% of peak
+[   145s]    343.1 it/s     98% of peak
+[   150s]    347.6 it/s    100% of peak
+[   155s]    343.5 it/s     98% of peak
+[   160s]    346.7 it/s     99% of peak
+[   165s]    348.4 it/s    100% of peak
+[   170s]    348.6 it/s    100% of peak
+[   175s]    349.0 it/s    100% of peak
+[   180s]    348.7 it/s    100% of peak
+[   185s]    343.1 it/s     98% of peak
+[   190s]    341.3 it/s     98% of peak
+[   195s]    342.4 it/s     98% of peak
+[   200s]    342.6 it/s     98% of peak
+[   205s]    342.9 it/s     98% of peak
+[   210s]    342.5 it/s     98% of peak
+[   215s]    342.3 it/s     98% of peak
+[   220s]    342.1 it/s     98% of peak
+[   225s]    341.9 it/s     98% of peak
+[   230s]    341.0 it/s     98% of peak
+[   235s]    341.1 it/s     98% of peak
+[   240s]    341.7 it/s     98% of peak
+[   245s]    341.3 it/s     98% of peak
+[   250s]    342.8 it/s     98% of peak
+[   255s]    344.2 it/s     99% of peak
+[   260s]    342.4 it/s     98% of peak
+[   265s]    343.3 it/s     98% of peak
+[   270s]    342.0 it/s     98% of peak
+[   275s]    341.5 it/s     98% of peak
+[   280s]    342.9 it/s     98% of peak
+[   285s]    342.4 it/s     98% of peak
+[   290s]    342.5 it/s     98% of peak
+[   295s]    342.6 it/s     98% of peak
+GPU load finished.
+
+=================== phase: sensors  (300 s) ===================
+Subscribed to 2 topics.
+
+[     5s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      24     0.8
+  /imu                                         400.3    0.00       4       -
+
+[    10s] phase=sensors  total 14.0 MB/s  sensor_load busy 25%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      24     0.8
+  /imu                                         399.9    0.00       5       -
+
+[    15s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      24     0.8
+  /imu                                         399.9    0.00       4       -
+
+[    20s] phase=sensors  total 13.9 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      24     0.8
+  /imu                                         400.1    0.00       4       -
+
+[    25s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[    30s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         399.8    0.00       4       -
+
+[    35s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      24     0.8
+  /imu                                         400.2    0.00       4       -
+
+[    40s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         400.0    0.00       5       -
+
+[    45s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         400.1    0.00       4       -
+
+[    50s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      25     0.8
+  /imu                                         399.7    0.00       4       -
+
+[    55s] phase=sensors  total 13.9 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.92      24     0.8
+  /imu                                         400.2    0.00       5       -
+
+[    60s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      23     0.8
+  /imu                                         400.0    0.00       4       -
+
+[    65s] phase=sensors  total 13.9 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      23     0.8
+  /imu                                         400.1    0.00       4       -
+
+[    70s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      23     0.8
+  /imu                                         399.9    0.00       4       -
+
+[    75s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      23     0.8
+  /imu                                         400.0    0.00       5       -
+
+[    80s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      23     0.8
+  /imu                                         400.1    0.00       4       -
+
+[    85s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[    90s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      24     0.8
+  /imu                                         399.9    0.00       4       -
+
+[    95s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      24     0.8
+  /imu                                         399.9    0.00       4       -
+
+[   100s] phase=sensors  total 13.9 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      24     0.8
+  /imu                                         400.1    0.00       4       -
+
+[   105s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   110s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         399.8    0.00       4       -
+
+[   115s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      24     0.8
+  /imu                                         400.2    0.00       4       -
+
+[   120s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         400.0    0.00       5       -
+
+[   125s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      25     0.8
+  /imu                                         400.1    0.00       5       -
+
+[   130s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         400.0    0.00       5       -
+
+[   135s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      24     0.8
+  /imu                                         399.9    0.00       4       -
+
+[   140s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   145s] phase=sensors  total 13.9 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.92      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   150s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      24     0.8
+  /imu                                         400.1    0.00       5       -
+
+[   155s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         399.8    0.00       4       -
+
+[   160s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         400.1    0.00       4       -
+
+[   165s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   170s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         400.1    0.00       5       -
+
+[   175s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   180s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      24     0.8
+  /imu                                         399.9    0.00       5       -
+
+[   185s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      23     0.8
+  /imu                                         399.9    0.00       4       -
+
+[   190s] phase=sensors  total 13.9 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      24     0.8
+  /imu                                         400.2    0.00       5       -
+
+[   195s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   200s] phase=sensors  total 13.9 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      24     0.8
+  /imu                                         399.9    0.00       4       -
+
+[   205s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      24     0.8
+  /imu                                         400.1    0.00       4       -
+
+[   210s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   215s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      24     0.8
+  /imu                                         399.9    0.00       4       -
+
+[   220s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   225s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         400.1    0.00       5       -
+
+[   230s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      24     0.8
+  /imu                                         399.9    0.00       4       -
+
+[   235s] phase=sensors  total 13.9 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   240s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   245s] phase=sensors  total 13.9 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      23     0.8
+  /imu                                         400.1    0.00       4       -
+
+[   250s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   255s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      24     0.8
+  /imu                                         399.8    0.00       5       -
+
+[   260s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      24     0.8
+  /imu                                         400.2    0.00       4       -
+
+[   265s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      25     0.8
+  /imu                                         400.1    0.00       4       -
+
+[   270s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      24     0.8
+  /imu                                         399.9    0.00       4       -
+
+[   275s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      24     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   280s] phase=sensors  total 13.9 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      24     0.8
+  /imu                                         400.1    0.00       4       -
+
+[   285s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      24     0.8
+  /imu                                         400.0    0.00       5       -
+
+[   290s] phase=sensors  total 13.9 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.92      23     0.8
+  /imu                                         400.0    0.00       4       -
+
+[   295s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      23     0.8
+  /imu                                         399.9    0.00       4       -
+
+[   300s] phase=sensors  total 14.0 MB/s  sensor_load busy 24%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      23     0.8
+  /imu                                         400.0    0.00       4       -
+
+=================== phase: starting  (about 20 s) ===================
+
+=================== phase: combined  (900 s) ===================
++ stress-ng --cpu 14 --cpu-method matrixprod --cpu-load 100 --timeout 900s --metrics-brief
+Memory: 116713 MB free, filling 112617 MB with 4 workers, leaving 4 GB.
++ stress-ng --vm 1 --vm-bytes 28154m --vm-keep --oomable --timeout 900s
++ stress-ng --vm 1 --vm-bytes 28154m --vm-keep --oomable --timeout 900s
++ stress-ng --vm 1 --vm-bytes 28154m --vm-keep --oomable --timeout 900s
++ stress-ng --vm 1 --vm-bytes 28154m --vm-keep --oomable --timeout 900s
+stress-ng: info:  [45385] setting to a 15 mins, 0 secs run per stressor
+stress-ng: info:  [45382] setting to a 15 mins, 0 secs run per stressor
+stress-ng: info:  [45387] setting to a 15 mins, 0 secs run per stressor
+stress-ng: info:  [45386] setting to a 15 mins, 0 secs run per stressor
+stress-ng: info:  [45388] setting to a 15 mins, 0 secs run per stressor
+stress-ng: info:  [45385] dispatching hogs: 1 vm
+stress-ng: info:  [45387] dispatching hogs: 1 vm
+stress-ng: info:  [45388] dispatching hogs: 1 vm
+stress-ng: info:  [45382] dispatching hogs: 14 cpu
+stress-ng: info:  [45386] dispatching hogs: 1 vm
+stress-ng: warn:  [45389] vm: WARNING: finished prematurely after just 9 mins, 0.08 secs
+stress-ng: info:  [45385] skipped: 0
+stress-ng: info:  [45385] passed: 1: vm (1)
+stress-ng: info:  [45385] failed: 0
+stress-ng: info:  [45385] metrics untrustworthy: 0
+stress-ng: info:  [45385] successful run completed in 8 mins, 59.58 secs
+stress-ng: metrc: [45382] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [45382]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [45382] cpu              623090    900.05   9506.60      7.86       692.29          65.49
+stress-ng: info:  [45382] skipped: 0
+stress-ng: info:  [45382] passed: 14: cpu (14)
+stress-ng: info:  [45382] failed: 0
+stress-ng: info:  [45382] metrics untrustworthy: 0
+stress-ng: info:  [45382] successful run completed in 15 mins, 0.20 secs
+stress-ng: info:  [45386] skipped: 0
+stress-ng: info:  [45386] passed: 1: vm (1)
+stress-ng: info:  [45386] failed: 0
+stress-ng: info:  [45386] metrics untrustworthy: 0
+stress-ng: info:  [45386] successful run completed in 15 mins, 5.08 secs
+stress-ng: info:  [45388] skipped: 0
+stress-ng: info:  [45388] passed: 1: vm (1)
+stress-ng: info:  [45388] failed: 0
+stress-ng: info:  [45388] metrics untrustworthy: 0
+stress-ng: info:  [45388] successful run completed in 15 mins, 5.08 secs
+stress-ng: info:  [45387] skipped: 0
+stress-ng: info:  [45387] passed: 1: vm (1)
+stress-ng: info:  [45387] failed: 0
+stress-ng: info:  [45387] metrics untrustworthy: 0
+stress-ng: info:  [45387] successful run completed in 15 mins, 5.09 secs
+
+=================== phase: cooldown  (180 s) ===================
+Logger stopped after 2429 s.
+
+Run folder: runs/20261129_071150
+
+COMPUTER
+phase     secs  CPU avg  idlest core  RAM used GiB (peak)  RAM free GiB (min)  GPU avg  temp max C  CPU freq min
+--------  ----  -------  -----------  -------------------  ------------------  -------  ----------  ------------
+baseline  120   1%       0%           3.7                  119.1               0%       38          38%         
+cpu       301   100%     98%          3.7                  119.1               0%       52          50%         
+memory    302   31%      0%           119.1                3.8                 0%       50          50%         
+gpu       302   3%       0%           8.8                  114.0               95%      82          40%         
+sensors   303   5%       0%           3.7                  119.1               0%       71          38%         
+combined  907   99%      98%          122.8                0.0                 92%      92          44%         
+cooldown  180   2%       0%           3.8                  119.0               0%       78          38%         
+
+SENSORS
+topic   Hz sensors  Hz combined  longest gap ms  gap limit ms  latency max ms
+------  ----------  -----------  --------------  ------------  --------------
+/image  60.6        60.4         3040            500           2988          
+/imu    400.0       396.9        3023            500           -             
+
+CHECKS
+  [PASS] CPU fully loaded in the cpu phase: average 100% (target 95%)
+  [PASS] CPU fully loaded in the combined phase: average 99% (target 95%)
+  [WARN] CPU not throttled in the cpu phase: lowest clock 50% of maximum
+  [PASS] Memory filled in the memory phase: free RAM fell to 3.8 GiB (reserve 4 GiB)
+  [PASS] Memory reserve kept in the memory phase: free RAM fell to 3.8 GiB, the reserve is 4 GiB
+  [PASS] Memory filled in the combined phase: free RAM fell to 0.0 GiB (reserve 4 GiB)
+  [FAIL] Memory reserve kept in the combined phase: free RAM fell to 0.0 GiB, the reserve is 4 GiB
+  [PASS] GPU loaded in the gpu phase: average 95% (target 90%)
+  [PASS] GPU loaded in the combined phase: average 92% (target 90%)
+  [PASS] Computer temperature: peak 92 C (limit 95 C)
+  [PASS] No swapping: swap grew by 0 MiB
+  [MISSING] Robot telemetry recorded: no loop.csv: the logger ran without ROS 2, so nothing is known about the robot
+  [PASS] Sensor rates held under load: all within 90% of the 'sensors' phase
+  [FAIL] No long gaps in sensor topics: /image 3040 ms in 'combined' (limit 500 ms); /imu 3023 ms in 'combined' (limit 500 ms)
+  [PASS] Every sensor topic delivered data: all topics active
+  [PASS] GPU throughput held (no thermal throttling): last windows at 98% of the best window
+
+RESULT: FAIL  (2 failed, 1 missing, 1 warnings, 0 skipped)
+
+Run folder: runs/20261129_071150

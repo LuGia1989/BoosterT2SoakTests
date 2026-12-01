@@ -1,0 +1,25 @@
+NOTE: --no-sensors: no sensor test, so no sensors phase and no sensor load in combined.
+ROS 2 / booster_interface not available (No module named 'booster_interface'); logging system.csv only.
+Logging to runs/20261201_015053   cores: 14   thermal zones: 5   GPU source: nvidia-smi   robot: no
+
+=================== phase: baseline  (60 s) ===================
+
+=================== phase: starting  (about 20 s) ===================
+
+=================== phase: combined  (21600 s) ===================
++ stress-ng --cpu 14 --cpu-method matrixprod --cpu-load 100 --timeout 21600s --metrics-brief
+Memory: 116659 MB free, filling 100275 MB with 4 workers, leaving 16 GB.
++ stress-ng --vm 1 --vm-bytes 25068m --vm-keep --oomable --timeout 21600s
++ stress-ng --vm 1 --vm-bytes 25068m --vm-keep --oomable --timeout 21600s
++ stress-ng --vm 1 --vm-bytes 25068m --vm-keep --oomable --timeout 21600s
++ stress-ng --vm 1 --vm-bytes 25068m --vm-keep --oomable --timeout 21600s
+stress-ng: info:  [259037] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [259036] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [259038] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [259032] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [259035] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [259037] dispatching hogs: 1 vm
+stress-ng: info:  [259035] dispatching hogs: 1 vm
+stress-ng: info:  [259036] dispatching hogs: 1 vm
+stress-ng: info:  [259032] dispatching hogs: 14 cpu
+stress-ng: info:  [259038] dispatching hogs: 1 vm

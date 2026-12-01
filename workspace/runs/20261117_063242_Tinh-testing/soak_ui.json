@@ -1,0 +1,27 @@
+{
+ "run": "20261117_063242_Tinh-testing",
+ "pid": 14969,
+ "command": "./run_soak.sh --phases combined --scale 2 --combined 120 --out runs/20261117_063242_Tinh-testing",
+ "phases": [
+  "combined"
+ ],
+ "blocks": [
+  [
+   "starting",
+   12
+  ],
+  [
+   "combined",
+   60
+  ]
+ ],
+ "scale": 2,
+ "reserve_gb": 4,
+ "started": 1794897162.4,
+ "finished": 1794897242.2,
+ "exit_code": 3,
+ "stopped": false,
+ "oom_kill_count_start": 1,
+ "oom_kill_count_end": 1,
+ "oom_kills": []
+}

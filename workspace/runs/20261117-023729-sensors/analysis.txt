@@ -1,0 +1,22 @@
+Run folder: runs/20261117-023729-sensors
+
+COMPUTER
+phase    secs  CPU avg  idlest core  RAM used GiB (peak)  RAM free GiB (min)  GPU avg  temp max C  CPU freq min  power W
+-------  ----  -------  -----------  -------------------  ------------------  -------  ----------  ------------  -------
+sensors  309   2%       0%           5.9                  116.9               0%       42          100%          5      
+
+SENSORS
+topic   Hz sensors  longest gap ms  latency max ms
+------  ----------  --------------  --------------
+/image  30.3        35              1             
+/imu    200.0       6               -             
+
+CHECKS
+  [PASS] Computer temperature: peak 42 C (limit 95 C)
+  [PASS] No swapping: swap grew by 0 MiB
+  [MISSING] Robot telemetry recorded: no loop.csv: the logger ran without ROS 2, so nothing is known about the robot
+  [SKIP] Sensor rates held under load: needs the sensor load in two phases to compare
+  [PASS] Every sensor topic delivered data: all topics active
+
+RESULT: INCOMPLETE  (0 failed, 1 missing, 0 warnings, 1 skipped)
+Nothing failed, but the MISSING items mean part of the test did not happen. Do not treat this run as a pass.

@@ -1,0 +1,24 @@
+{
+ "run": "20261201_005555",
+ "pid": 251215,
+ "command": "./run_soak.sh --phases gpu --out runs/20261201_005555",
+ "phases": [
+  "gpu"
+ ],
+ "blocks": [
+  [
+   "gpu",
+   300
+  ]
+ ],
+ "reserve_gb": 4,
+ "sensor_test": false,
+ "cpu_cores": null,
+ "started": 1796086555.1,
+ "finished": 1796086857.8,
+ "exit_code": 130,
+ "stopped": true,
+ "oom_kill_count_start": 7,
+ "oom_kill_count_end": 7,
+ "oom_kills": []
+}

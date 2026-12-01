@@ -1,0 +1,32 @@
+ROS 2 / booster_interface not available (No module named 'booster_interface'); logging system.csv only.
+Logging to runs/20261118_232145   cores: 14   thermal zones: 5   GPU source: nvidia-smi   robot: no
+
+=================== phase: baseline  (24 s) ===================
+
+=================== phase: cpu  (60 s) ===================
++ stress-ng --cpu 14 --cpu-method matrixprod --cpu-load 100 --timeout 60s --metrics-brief
+stress-ng: info:  [6615] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [6615] dispatching hogs: 14 cpu
+stress-ng: metrc: [6615] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [6615]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [6615] cpu               68404     60.03    825.74      0.18      1139.50          82.82
+stress-ng: info:  [6615] skipped: 0
+stress-ng: info:  [6615] passed: 14: cpu (14)
+stress-ng: info:  [6615] failed: 0
+stress-ng: info:  [6615] metrics untrustworthy: 0
+stress-ng: info:  [6615] successful run completed in 1 min, 0.07 secs
+
+=================== phase: memory  (60 s) ===================
+Memory: 122092 MB free, filling 117996 MB with 4 workers, leaving 4 GB.
++ stress-ng --vm 1 --vm-bytes 29499m --vm-keep --oomable --timeout 60s
++ stress-ng --vm 1 --vm-bytes 29499m --vm-keep --oomable --timeout 60s
++ stress-ng --vm 1 --vm-bytes 29499m --vm-keep --oomable --timeout 60s
++ stress-ng --vm 1 --vm-bytes 29499m --vm-keep --oomable --timeout 60s
+stress-ng: info:  [6814] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [6812] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [6813] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [6815] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [6814] dispatching hogs: 1 vm
+stress-ng: info:  [6813] dispatching hogs: 1 vm
+stress-ng: info:  [6815] dispatching hogs: 1 vm
+stress-ng: info:  [6812] dispatching hogs: 1 vm

@@ -1,0 +1,153 @@
+NOTE: --no-sensors: no sensor test, so no sensors phase and no sensor load in combined.
+ROS 2 / booster_interface not available (No module named 'booster_interface'); logging system.csv only.
+Logging to runs/20261129_082649   cores: 14   thermal zones: 5   GPU source: nvidia-smi   robot: no
+
+=================== phase: baseline  (24 s) ===================
+
+=================== phase: cpu  (60 s) ===================
++ stress-ng --cpu 14 --cpu-method matrixprod --cpu-load 100 --timeout 60s --metrics-brief
+stress-ng: info:  [52366] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [52366] dispatching hogs: 14 cpu
+stress-ng: metrc: [52366] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [52366]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [52366] cpu               68254     60.03    824.12      0.07      1136.91          82.81
+stress-ng: info:  [52366] skipped: 0
+stress-ng: info:  [52366] passed: 14: cpu (14)
+stress-ng: info:  [52366] failed: 0
+stress-ng: info:  [52366] metrics untrustworthy: 0
+stress-ng: info:  [52366] successful run completed in 1 min, 0.07 secs
+
+=================== phase: memory  (60 s) ===================
+Memory: 121913 MB free, filling 117817 MB with 4 workers, leaving 4 GB.
++ stress-ng --vm 1 --vm-bytes 29454m --vm-keep --oomable --timeout 60s
++ stress-ng --vm 1 --vm-bytes 29454m --vm-keep --oomable --timeout 60s
++ stress-ng --vm 1 --vm-bytes 29454m --vm-keep --oomable --timeout 60s
++ stress-ng --vm 1 --vm-bytes 29454m --vm-keep --oomable --timeout 60s
+stress-ng: info:  [52547] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [52548] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [52550] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [52549] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [52547] dispatching hogs: 1 vm
+stress-ng: info:  [52548] dispatching hogs: 1 vm
+stress-ng: info:  [52550] dispatching hogs: 1 vm
+stress-ng: info:  [52549] dispatching hogs: 1 vm
+stress-ng: info:  [52550] skipped: 0
+stress-ng: info:  [52550] passed: 1: vm (1)
+stress-ng: info:  [52550] failed: 0
+stress-ng: info:  [52550] metrics untrustworthy: 0
+stress-ng: info:  [52550] successful run completed in 1 min, 0.08 secs
+stress-ng: info:  [52547] skipped: 0
+stress-ng: info:  [52547] passed: 1: vm (1)
+stress-ng: info:  [52547] failed: 0
+stress-ng: info:  [52547] metrics untrustworthy: 0
+stress-ng: info:  [52547] successful run completed in 1 min, 0.09 secs
+stress-ng: info:  [52549] skipped: 0
+stress-ng: info:  [52549] passed: 1: vm (1)
+stress-ng: info:  [52549] failed: 0
+stress-ng: info:  [52549] metrics untrustworthy: 0
+stress-ng: info:  [52549] successful run completed in 1 min, 0.09 secs
+stress-ng: info:  [52548] skipped: 0
+stress-ng: info:  [52548] passed: 1: vm (1)
+stress-ng: info:  [52548] failed: 0
+stress-ng: info:  [52548] metrics untrustworthy: 0
+stress-ng: info:  [52548] successful run completed in 1 min, 1.61 secs
+
+=================== phase: gpu  (60 s) ===================
+GPU: NVIDIA Thor
+Holding 4.0 GiB. Matrix 4096x4096, conv input 8x32x256x256. Running 60 s.
+[     5s]    330.4 it/s    100% of peak
+[    10s]    351.5 it/s    100% of peak
+[    15s]    351.1 it/s    100% of peak
+[    20s]    351.2 it/s    100% of peak
+[    25s]    351.1 it/s    100% of peak
+[    30s]    351.3 it/s    100% of peak
+[    35s]    350.7 it/s    100% of peak
+[    40s]    351.0 it/s    100% of peak
+[    45s]    350.8 it/s    100% of peak
+[    50s]    351.0 it/s    100% of peak
+[    55s]    351.3 it/s    100% of peak
+GPU load finished.
+
+=================== phase: starting  (about 20 s) ===================
+
+=================== phase: combined  (180 s) ===================
++ stress-ng --cpu 14 --cpu-method matrixprod --cpu-load 100 --timeout 180s --metrics-brief
+Memory: 116820 MB free, filling 112724 MB with 4 workers, leaving 4 GB.
++ stress-ng --vm 1 --vm-bytes 28181m --vm-keep --oomable --timeout 180s
++ stress-ng --vm 1 --vm-bytes 28181m --vm-keep --oomable --timeout 180s
++ stress-ng --vm 1 --vm-bytes 28181m --vm-keep --oomable --timeout 180s
++ stress-ng --vm 1 --vm-bytes 28181m --vm-keep --oomable --timeout 180s
+stress-ng: info:  [52975] setting to a 3 mins, 0 secs run per stressor
+stress-ng: info:  [52969] setting to a 3 mins, 0 secs run per stressor
+stress-ng: info:  [52974] setting to a 3 mins, 0 secs run per stressor
+stress-ng: info:  [52972] setting to a 3 mins, 0 secs run per stressor
+stress-ng: info:  [52973] setting to a 3 mins, 0 secs run per stressor
+stress-ng: info:  [52969] dispatching hogs: 14 cpu
+stress-ng: info:  [52975] dispatching hogs: 1 vm
+stress-ng: info:  [52972] dispatching hogs: 1 vm
+stress-ng: info:  [52974] dispatching hogs: 1 vm
+stress-ng: info:  [52973] dispatching hogs: 1 vm
+stress-ng: info:  [52974] skipped: 0
+stress-ng: info:  [52974] passed: 1: vm (1)
+stress-ng: info:  [52974] failed: 0
+stress-ng: info:  [52974] metrics untrustworthy: 0
+stress-ng: info:  [52974] successful run completed in 3 mins, 0.08 secs
+stress-ng: info:  [52975] skipped: 0
+stress-ng: info:  [52975] passed: 1: vm (1)
+stress-ng: info:  [52975] failed: 0
+stress-ng: info:  [52975] metrics untrustworthy: 0
+stress-ng: info:  [52975] successful run completed in 3 mins, 0.08 secs
+stress-ng: info:  [52972] skipped: 0
+stress-ng: info:  [52972] passed: 1: vm (1)
+stress-ng: info:  [52972] failed: 0
+stress-ng: info:  [52972] metrics untrustworthy: 0
+stress-ng: info:  [52972] successful run completed in 3 mins, 0.08 secs
+stress-ng: metrc: [52969] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [52969]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [52969] cpu              148577    180.04   1864.57      0.58       825.23          79.66
+stress-ng: info:  [52969] skipped: 0
+stress-ng: info:  [52969] passed: 14: cpu (14)
+stress-ng: info:  [52969] failed: 0
+stress-ng: info:  [52969] metrics untrustworthy: 0
+stress-ng: info:  [52969] successful run completed in 3 mins, 0.08 secs
+stress-ng: info:  [52973] skipped: 0
+stress-ng: info:  [52973] passed: 1: vm (1)
+stress-ng: info:  [52973] failed: 0
+stress-ng: info:  [52973] metrics untrustworthy: 0
+stress-ng: info:  [52973] successful run completed in 3 mins, 0.09 secs
+
+=================== phase: cooldown  (36 s) ===================
+Logger stopped after 435 s.
+
+Run folder: runs/20261129_082649
+
+COMPUTER
+phase     secs  CPU avg  idlest core  RAM used GiB (peak)  RAM free GiB (min)  GPU avg  temp max C  CPU freq min
+--------  ----  -------  -----------  -------------------  ------------------  -------  ----------  ------------
+baseline  24    2%       0%           3.7                  119.1               0%       58          40%         
+cpu       61    98%      97%          3.8                  119.0               0%       63          51%         
+memory    62    31%      0%           119.0                3.8                 0%       59          50%         
+gpu       62    3%       0%           8.8                  114.0               92%      78          40%         
+combined  181   99%      98%          119.9                2.9                 92%      84          53%         
+cooldown  36    2%       0%           3.7                  119.1               0%       76          40%         
+
+CHECKS
+  [SKIP] Load ran: sensors in phase 'combined': left out with --no-sensors (T2 All tests off)
+  [PASS] CPU fully loaded in the cpu phase: average 100% (target 95%)
+  [PASS] CPU fully loaded in the combined phase: average 100% (target 95%)
+  [WARN] CPU not throttled in the cpu phase: lowest clock 51% of maximum
+  [PASS] Memory filled in the memory phase: free RAM fell to 3.8 GiB (reserve 4 GiB)
+  [PASS] Memory reserve kept in the memory phase: free RAM fell to 3.8 GiB, the reserve is 4 GiB
+  [PASS] Memory filled in the combined phase: free RAM fell to 2.9 GiB (reserve 4 GiB)
+  [PASS] Memory reserve kept in the combined phase: free RAM fell to 2.9 GiB, the reserve is 4 GiB
+  [PASS] GPU loaded in the gpu phase: average 95% (target 90%)
+  [PASS] GPU loaded in the combined phase: average 92% (target 90%)
+  [PASS] Computer temperature: peak 84 C (limit 95 C)
+  [PASS] No swapping: swap grew by 0 MiB
+  [MISSING] Robot telemetry recorded: no loop.csv: the logger ran without ROS 2, so nothing is known about the robot
+  [PASS] GPU throughput held (no thermal throttling): last windows at 100% of the best window
+
+RESULT: INCOMPLETE  (0 failed, 1 missing, 1 warnings, 1 skipped)
+Nothing failed, but the MISSING items mean part of the test did not happen. Do not treat this run as a pass.
+
+Run folder: runs/20261129_082649

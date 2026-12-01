@@ -1,0 +1,57 @@
+{
+ "run": "20261118_222136",
+ "pid": 3199,
+ "command": "./run_soak.sh --quick --out runs/20261118_222136",
+ "phases": [
+  "baseline",
+  "cpu",
+  "memory",
+  "gpu",
+  "sensors",
+  "combined",
+  "cooldown"
+ ],
+ "blocks": [
+  [
+   "baseline",
+   24
+  ],
+  [
+   "cpu",
+   60
+  ],
+  [
+   "memory",
+   60
+  ],
+  [
+   "gpu",
+   60
+  ],
+  [
+   "sensors",
+   60
+  ],
+  [
+   "starting",
+   12
+  ],
+  [
+   "combined",
+   180
+  ],
+  [
+   "cooldown",
+   36
+  ]
+ ],
+ "scale": 5,
+ "reserve_gb": 4,
+ "started": 1795040496.5,
+ "finished": 1795041005.2,
+ "exit_code": 3,
+ "stopped": false,
+ "oom_kill_count_start": 0,
+ "oom_kill_count_end": 0,
+ "oom_kills": []
+}

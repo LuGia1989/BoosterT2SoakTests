@@ -1,0 +1,28 @@
+{
+ "run": "20261129_091413",
+ "pid": 55714,
+ "command": "./run_soak.sh --phases combined --combined-minutes 2 --no-sensors --out runs/20261129_091413",
+ "phases": [
+  "combined"
+ ],
+ "blocks": [
+  [
+   "starting",
+   12
+  ],
+  [
+   "combined",
+   120
+  ]
+ ],
+ "reserve_gb": 4,
+ "sensor_test": false,
+ "cpu_cores": null,
+ "started": 1795943653.4,
+ "finished": 1795943788.7,
+ "exit_code": 3,
+ "stopped": false,
+ "oom_kill_count_start": 6,
+ "oom_kill_count_end": 6,
+ "oom_kills": []
+}

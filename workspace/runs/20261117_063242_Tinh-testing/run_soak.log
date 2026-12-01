@@ -1,0 +1,81 @@
+ROS 2 / booster_interface not available (No module named 'booster_interface'); logging system.csv only.
+Logging to runs/20261117_063242_Tinh-testing   cores: 14   thermal zones: 5   GPU source: nvidia-smi   robot: no
+
+=================== phase: starting  (about 20 s) ===================
+
+=================== phase: combined  (60 s) ===================
++ stress-ng --cpu 14 --cpu-method matrixprod --cpu-load 100 --timeout 60s --metrics-brief
+Memory: 115065 MB free, filling 110969 MB with 4 workers, leaving 4 GB.
++ stress-ng --vm 1 --vm-bytes 27742m --vm-keep --oomable --timeout 60s
++ stress-ng --vm 1 --vm-bytes 27742m --vm-keep --oomable --timeout 60s
++ stress-ng --vm 1 --vm-bytes 27742m --vm-keep --oomable --timeout 60s
++ stress-ng --vm 1 --vm-bytes 27742m --vm-keep --oomable --timeout 60s
+stress-ng: info:  [15153] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [15156] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [15157] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [15158] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [15159] setting to a 1 min, 0 secs run per stressor
+stress-ng: info:  [15153] dispatching hogs: 14 cpu
+stress-ng: info:  [15156] dispatching hogs: 1 vm
+stress-ng: info:  [15157] dispatching hogs: 1 vm
+stress-ng: info:  [15158] dispatching hogs: 1 vm
+stress-ng: info:  [15159] dispatching hogs: 1 vm
+stress-ng: metrc: [15153] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [15153]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [15153] cpu               45797     60.04    626.34      0.12       762.82          73.10
+stress-ng: info:  [15153] skipped: 0
+stress-ng: info:  [15153] passed: 14: cpu (14)
+stress-ng: info:  [15153] failed: 0
+stress-ng: info:  [15153] metrics untrustworthy: 0
+stress-ng: info:  [15153] successful run completed in 1 min, 0.08 secs
+stress-ng: info:  [15157] skipped: 0
+stress-ng: info:  [15157] passed: 1: vm (1)
+stress-ng: info:  [15157] failed: 0
+stress-ng: info:  [15157] metrics untrustworthy: 0
+stress-ng: info:  [15157] successful run completed in 1 min, 0.11 secs
+stress-ng: info:  [15159] skipped: 0
+stress-ng: info:  [15159] passed: 1: vm (1)
+stress-ng: info:  [15159] failed: 0
+stress-ng: info:  [15159] metrics untrustworthy: 0
+stress-ng: info:  [15159] successful run completed in 1 min, 0.12 secs
+stress-ng: info:  [15158] skipped: 0
+stress-ng: info:  [15158] passed: 1: vm (1)
+stress-ng: info:  [15158] failed: 0
+stress-ng: info:  [15158] metrics untrustworthy: 0
+stress-ng: info:  [15158] successful run completed in 1 min, 0.12 secs
+stress-ng: info:  [15156] skipped: 0
+stress-ng: info:  [15156] passed: 1: vm (1)
+stress-ng: info:  [15156] failed: 0
+stress-ng: info:  [15156] metrics untrustworthy: 0
+stress-ng: info:  [15156] successful run completed in 1 min, 1.86 secs
+Logger stopped after 78 s.
+
+Run folder: runs/20261117_063242_Tinh-testing
+
+COMPUTER
+phase     secs  CPU avg  idlest core  RAM used GiB (peak)  RAM free GiB (min)  GPU avg  temp max C  CPU freq min  power W
+--------  ----  -------  -----------  -------------------  ------------------  -------  ----------  ------------  -------
+combined  63    96%      94%          119.1                3.7                 94%      81          100%          61     
+
+SENSORS
+topic   Hz combined  longest gap ms  latency max ms
+------  -----------  --------------  --------------
+/image  30.3         46              13            
+/imu    196.1        20              -             
+
+CHECKS
+  [PASS] CPU fully loaded in the combined phase: average 97% (target 95%)
+  [PASS] Memory filled in the combined phase: free RAM fell to 3.7 GiB (reserve 4 GiB)
+  [PASS] Memory reserve kept in the combined phase: free RAM fell to 3.7 GiB, the reserve is 4 GiB
+  [PASS] GPU loaded in the combined phase: average 94% (target 90%)
+  [PASS] Computer temperature: peak 81 C (limit 95 C)
+  [PASS] No swapping: swap grew by 0 MiB
+  [MISSING] Robot telemetry recorded: no loop.csv: the logger ran without ROS 2, so nothing is known about the robot
+  [SKIP] Sensor rates held under load: needs the sensor load in two phases to compare
+  [PASS] Every sensor topic delivered data: all topics active
+  [PASS] GPU throughput held (no thermal throttling): last windows at 86% of the best window
+
+RESULT: INCOMPLETE  (0 failed, 1 missing, 0 warnings, 1 skipped)
+Nothing failed, but the MISSING items mean part of the test did not happen. Do not treat this run as a pass.
+
+Run folder: runs/20261117_063242_Tinh-testing

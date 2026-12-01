@@ -1,0 +1,13 @@
+t,phase,topic,type,hz,mb_per_s,max_gap_ms,latency_mean_ms,latency_max_ms
+1794887817.3,sensors,/image,sensor_msgs/msg/Image,30.19,6.956,33.2,0.4,0.7
+1794887817.3,sensors,/imu,sensor_msgs/msg/Imu,200.15,0.000,6.1,,
+1794887822.3,sensors,/image,sensor_msgs/msg/Image,30.40,7.004,33.2,0.4,0.5
+1794887822.3,sensors,/imu,sensor_msgs/msg/Imu,200.00,0.000,5.3,,
+1794887827.3,sensors,/image,sensor_msgs/msg/Image,30.17,6.951,33.1,0.3,0.4
+1794887827.3,sensors,/imu,sensor_msgs/msg/Imu,200.00,0.000,5.8,,
+1794887832.3,sensors,/image,sensor_msgs/msg/Image,30.40,7.004,34.3,0.4,0.6
+1794887832.3,sensors,/imu,sensor_msgs/msg/Imu,200.00,0.000,5.7,,
+1794887837.3,sensors,/image,sensor_msgs/msg/Image,30.20,6.958,33.1,0.4,0.5
+1794887837.3,sensors,/imu,sensor_msgs/msg/Imu,200.00,0.000,5.3,,
+1794887842.3,sensors,/image,sensor_msgs/msg/Image,30.37,6.997,33.2,0.4,0.6
+1794887842.3,sensors,/imu,sensor_msgs/msg/Imu,200.00,0.000,5.6,,

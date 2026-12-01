@@ -1,0 +1,42 @@
+{
+ "run": "20261117_061641_Tinh-testing",
+ "pid": 13103,
+ "command": "./run_soak.sh --phases 'cpu memory gpu combined' --scale 2 --combined 120 --out runs/20261117_061641_Tinh-testing",
+ "phases": [
+  "cpu",
+  "memory",
+  "gpu",
+  "combined"
+ ],
+ "blocks": [
+  [
+   "cpu",
+   150
+  ],
+  [
+   "memory",
+   150
+  ],
+  [
+   "gpu",
+   150
+  ],
+  [
+   "starting",
+   12
+  ],
+  [
+   "combined",
+   60
+  ]
+ ],
+ "scale": 2,
+ "reserve_gb": 4,
+ "started": 1794896201.0,
+ "finished": 1794896732.1,
+ "exit_code": 3,
+ "stopped": false,
+ "oom_kill_count_start": 1,
+ "oom_kill_count_end": 1,
+ "oom_kills": []
+}

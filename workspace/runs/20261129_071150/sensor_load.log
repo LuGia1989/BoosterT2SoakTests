@@ -1,0 +1,911 @@
+Subscribed to 2 topics.
+
+[     5s] phase=combined  total 14.0 MB/s  sensor_load busy 23%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      32     1.8
+  /imu                                         398.9    0.00      20       -
+
+[    10s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      39     1.3
+  /imu                                         397.3    0.00      38       -
+
+[    15s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      33     1.2
+  /imu                                         399.2    0.00      13       -
+
+[    20s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.2
+  /imu                                         400.0    0.00      12       -
+
+[    25s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      32     1.4
+  /imu                                         395.8    0.00      11       -
+
+[    30s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      33     1.2
+  /imu                                         398.9    0.00      14       -
+
+[    35s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      30     1.4
+  /imu                                         398.1    0.00      13       -
+
+[    40s] phase=combined  total 14.0 MB/s  sensor_load busy 18%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      28     1.4
+  /imu                                         395.4    0.00      17       -
+
+[    45s] phase=combined  total 14.0 MB/s  sensor_load busy 17%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      33     1.3
+  /imu                                         394.6    0.00      16       -
+
+[    50s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      33     1.5
+  /imu                                         396.7    0.00      14       -
+
+[    55s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      34     1.3
+  /imu                                         396.9    0.00      12       -
+
+[    60s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      50     1.9
+  /imu                                         394.0    0.00      52       -
+
+[    65s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      31     1.5
+  /imu                                         397.1    0.00      12       -
+
+[    70s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      31     1.4
+  /imu                                         399.6    0.00      13       -
+
+[    75s] phase=combined  total 13.9 MB/s  sensor_load busy 18%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.92      33     1.5
+  /imu                                         395.0    0.00      13       -
+
+[    80s] phase=combined  total 14.0 MB/s  sensor_load busy 17%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      31     1.3
+  /imu                                         395.1    0.00      14       -
+
+[    85s] phase=combined  total 13.9 MB/s  sensor_load busy 17%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      32     1.4
+  /imu                                         397.7    0.00      12       -
+
+[    90s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      28     1.5
+  /imu                                         396.8    0.00      16       -
+
+[    95s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.5
+  /imu                                         396.7    0.00      14       -
+
+[   100s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      29     1.3
+  /imu                                         395.2    0.00      13       -
+
+[   105s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      29     1.3
+  /imu                                         397.2    0.00      13       -
+
+[   110s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      32     1.5
+  /imu                                         398.1    0.00      13       -
+
+[   115s] phase=combined  total 14.0 MB/s  sensor_load busy 21%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      32     1.8
+  /imu                                         399.5    0.00      12       -
+
+[   120s] phase=combined  total 13.9 MB/s  sensor_load busy 17%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      31     1.7
+  /imu                                         398.3    0.00      13       -
+
+[   125s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      30     1.3
+  /imu                                         400.1    0.00      11       -
+
+[   130s] phase=combined  total 13.9 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.92      31     1.3
+  /imu                                         398.0    0.00      15       -
+
+[   135s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      31     1.2
+  /imu                                         397.5    0.00      12       -
+
+[   140s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.0
+  /imu                                         399.2    0.00      11       -
+
+[   145s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      29     1.3
+  /imu                                         398.5    0.00      14       -
+
+[   150s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      31     1.1
+  /imu                                         396.4    0.00      10       -
+
+[   155s] phase=combined  total 13.9 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.95      29     1.3
+  /imu                                         395.7    0.00      11       -
+
+[   160s] phase=combined  total 14.0 MB/s  sensor_load busy 17%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      32     1.4
+  /imu                                         397.9    0.00      12       -
+
+[   165s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      30     1.4
+  /imu                                         397.5    0.00      12       -
+
+[   170s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      31     1.2
+  /imu                                         398.7    0.00      13       -
+
+[   175s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      33     1.3
+  /imu                                         398.9    0.00      12       -
+
+[   180s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.4
+  /imu                                         399.1    0.00      11       -
+
+[   185s] phase=combined  total 14.0 MB/s  sensor_load busy 19%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      28     1.7
+  /imu                                         396.6    0.00      13       -
+
+[   190s] phase=combined  total 13.9 MB/s  sensor_load busy 19%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      29     1.6
+  /imu                                         395.7    0.00      12       -
+
+[   195s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      29     1.2
+  /imu                                         398.7    0.00      11       -
+
+[   200s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      33     1.1
+  /imu                                         398.1    0.00      14       -
+
+[   205s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      32     1.2
+  /imu                                         397.0    0.00      23       -
+
+[   210s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      33     1.1
+  /imu                                         398.8    0.00      15       -
+
+[   215s] phase=combined  total 13.9 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      32     1.1
+  /imu                                         398.1    0.00      11       -
+
+[   220s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      30     1.0
+  /imu                                         398.0    0.00      11       -
+
+[   225s] phase=combined  total 13.9 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.92      33     1.2
+  /imu                                         398.6    0.00      12       -
+
+[   230s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      30     1.3
+  /imu                                         395.8    0.00      10       -
+
+[   235s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      34     1.0
+  /imu                                         395.6    0.00      12       -
+
+[   240s] phase=combined  total 14.0 MB/s  sensor_load busy 19%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.4
+  /imu                                         396.5    0.00      17       -
+
+[   245s] phase=combined  total 14.0 MB/s  sensor_load busy 26%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     2.1
+  /imu                                         397.2    0.00      12       -
+
+[   250s] phase=combined  total 14.0 MB/s  sensor_load busy 25%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      33     2.2
+  /imu                                         396.9    0.00      15       -
+
+[   255s] phase=combined  total 13.9 MB/s  sensor_load busy 23%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.95      32     1.7
+  /imu                                         398.1    0.00      14       -
+
+[   260s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.1
+  /imu                                         399.4    0.00      10       -
+
+[   265s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      29     1.0
+  /imu                                         397.1    0.00      12       -
+
+[   270s] phase=combined  total 14.0 MB/s  sensor_load busy 18%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.7   13.98      29     1.3
+  /imu                                         397.7    0.00      12       -
+
+[   275s] phase=combined  total 13.9 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      33     1.2
+  /imu                                         399.7    0.00      14       -
+
+[   280s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      32     1.3
+  /imu                                         399.0    0.00      12       -
+
+[   285s] phase=combined  total 13.9 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.92      30     1.5
+  /imu                                         397.4    0.00      12       -
+
+[   290s] phase=combined  total 14.0 MB/s  sensor_load busy 21%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      31     1.7
+  /imu                                         398.8    0.00      15       -
+
+[   295s] phase=combined  total 14.0 MB/s  sensor_load busy 23%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.7
+  /imu                                         398.9    0.00      14       -
+
+[   300s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      31     1.0
+  /imu                                         398.4    0.00      11       -
+
+[   305s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.2
+  /imu                                         400.0    0.00      11       -
+
+[   310s] phase=combined  total 14.0 MB/s  sensor_load busy 27%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      33     2.2
+  /imu                                         398.2    0.00      14       -
+
+[   315s] phase=combined  total 14.0 MB/s  sensor_load busy 28%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     2.2
+  /imu                                         398.1    0.00      12       -
+
+[   320s] phase=combined  total 14.0 MB/s  sensor_load busy 18%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      31     1.8
+  /imu                                         396.7    0.00      14       -
+
+[   325s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.95      32     1.3
+  /imu                                         397.9    0.00      11       -
+
+[   330s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.4
+  /imu                                         397.7    0.00      12       -
+
+[   335s] phase=combined  total 14.0 MB/s  sensor_load busy 18%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      30     1.4
+  /imu                                         397.8    0.00      13       -
+
+[   340s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.2
+  /imu                                         398.7    0.00      11       -
+
+[   345s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      31     1.3
+  /imu                                         397.6    0.00      13       -
+
+[   350s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      34     1.2
+  /imu                                         398.0    0.00      18       -
+
+[   355s] phase=combined  total 13.9 MB/s  sensor_load busy 20%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.94      28     1.4
+  /imu                                         397.9    0.00      17       -
+
+[   360s] phase=combined  total 14.0 MB/s  sensor_load busy 27%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      32     2.0
+  /imu                                         399.5    0.00      12       -
+
+[   365s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.3
+  /imu                                         399.3    0.00      12       -
+
+[   370s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      30     1.2
+  /imu                                         398.1    0.00      11       -
+
+[   375s] phase=combined  total 14.0 MB/s  sensor_load busy 21%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      31     1.6
+  /imu                                         398.0    0.00      11       -
+
+[   380s] phase=combined  total 14.0 MB/s  sensor_load busy 17%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      31     1.5
+  /imu                                         398.3    0.00      12       -
+
+[   385s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      30     1.4
+  /imu                                         397.9    0.00      11       -
+
+[   390s] phase=combined  total 13.9 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      30     1.8
+  /imu                                         398.7    0.00      13       -
+
+[   395s] phase=combined  total 14.0 MB/s  sensor_load busy 19%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      29     1.7
+  /imu                                         398.7    0.00      12       -
+
+[   400s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.3
+  /imu                                         394.6    0.00      13       -
+
+[   405s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      29     1.4
+  /imu                                         397.0    0.00      13       -
+
+[   410s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      33     1.5
+  /imu                                         395.3    0.00      15       -
+
+[   415s] phase=combined  total 14.0 MB/s  sensor_load busy 17%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      31     1.5
+  /imu                                         396.6    0.00      15       -
+
+[   420s] phase=combined  total 14.0 MB/s  sensor_load busy 17%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      35     1.4
+  /imu                                         399.3    0.00      14       -
+
+[   425s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      33     1.3
+  /imu                                         398.2    0.00      12       -
+
+[   430s] phase=combined  total 14.0 MB/s  sensor_load busy 17%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      32     1.2
+  /imu                                         399.3    0.00      12       -
+
+[   435s] phase=combined  total 13.9 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.95      32     1.4
+  /imu                                         397.9    0.00      13       -
+
+[   440s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      33     1.2
+  /imu                                         397.5    0.00      11       -
+
+[   445s] phase=combined  total 13.9 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.94      30     1.2
+  /imu                                         397.4    0.00      14       -
+
+[   450s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.4
+  /imu                                         398.0    0.00      16       -
+
+[   455s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      30     1.0
+  /imu                                         396.2    0.00      11       -
+
+[   460s] phase=combined  total 13.9 MB/s  sensor_load busy 18%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.92      31     1.6
+  /imu                                         398.6    0.00      15       -
+
+[   465s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      37     1.6
+  /imu                                         395.1    0.00      14       -
+
+[   470s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      31     1.5
+  /imu                                         398.0    0.00      12       -
+
+[   475s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      29     1.2
+  /imu                                         397.6    0.00      12       -
+
+[   480s] phase=combined  total 14.0 MB/s  sensor_load busy 18%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.95      32     1.2
+  /imu                                         398.7    0.00      17       -
+
+[   485s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.1
+  /imu                                         398.3    0.00      13       -
+
+[   490s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      36     1.3
+  /imu                                         397.8    0.00      13       -
+
+[   495s] phase=combined  total 13.9 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      28     1.5
+  /imu                                         397.1    0.00      19       -
+
+[   500s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      38     1.3
+  /imu                                         398.4    0.00      17       -
+
+[   505s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      31     1.1
+  /imu                                         397.7    0.00      12       -
+
+[   510s] phase=combined  total 14.0 MB/s  sensor_load busy 21%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     2.0
+  /imu                                         397.4    0.00      17       -
+
+[   515s] phase=combined  total 13.9 MB/s  sensor_load busy 18%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.95      30     1.5
+  /imu                                         398.5    0.00      12       -
+
+[   520s] phase=combined  total 13.9 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.94      53     1.7
+  /imu                                         396.5    0.00      33       -
+
+[   525s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.7   13.99      32     1.1
+  /imu                                         396.0    0.00      22       -
+
+[   530s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      33     1.2
+  /imu                                         397.9    0.00      13       -
+
+[   535s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      30     1.0
+  /imu                                         397.2    0.00      14       -
+
+[   541s] phase=combined  total 7.0 MB/s  sensor_load busy 11%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        30.4    7.01      66     3.2
+  /imu                                         191.8    0.00      90       -
+
+[   546s] phase=combined  total 14.1 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        61.4   14.14    3040    20.7
+  /imu                                         397.9    0.00    3023       -
+
+[   551s] phase=combined  total 13.9 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.95      28     1.1
+  /imu                                         396.8    0.00      13       -
+
+[   556s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      31     1.3
+  /imu                                         399.8    0.00      11       -
+
+[   561s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      32     1.4
+  /imu                                         397.5    0.00      12       -
+
+[   566s] phase=combined  total 13.9 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      34     1.0
+  /imu                                         398.5    0.00      11       -
+
+[   571s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      31     1.2
+  /imu                                         397.5    0.00      11       -
+
+[   576s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      28     0.9
+  /imu                                         400.5    0.00      12       -
+
+[   581s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      29     1.3
+  /imu                                         399.3    0.00      12       -
+
+[   586s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.6
+  /imu                                         397.2    0.00      12       -
+
+[   591s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      31     1.2
+  /imu                                         398.7    0.00      12       -
+
+[   596s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.7   13.99      29     1.3
+  /imu                                         399.0    0.00      12       -
+
+[   601s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      31     1.3
+  /imu                                         398.9    0.00      11       -
+
+[   606s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.2
+  /imu                                         398.4    0.00      12       -
+
+[   611s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.1
+  /imu                                         398.3    0.00      15       -
+
+[   616s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.3
+  /imu                                         399.8    0.00      14       -
+
+[   621s] phase=combined  total 14.0 MB/s  sensor_load busy 17%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      30     1.2
+  /imu                                         395.5    0.00      11       -
+
+[   626s] phase=combined  total 13.9 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      33     1.2
+  /imu                                         399.3    0.00      13       -
+
+[   631s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      32     1.3
+  /imu                                         398.7    0.00      10       -
+
+[   636s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     0.9
+  /imu                                         397.6    0.00      16       -
+
+[   641s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.0
+  /imu                                         399.2    0.00      10       -
+
+[   646s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.2
+  /imu                                         399.8    0.00      13       -
+
+[   651s] phase=combined  total 14.0 MB/s  sensor_load busy 18%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      30     1.3
+  /imu                                         398.1    0.00      12       -
+
+[   656s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      29     1.2
+  /imu                                         398.9    0.00      11       -
+
+[   661s] phase=combined  total 13.9 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.92      31     1.1
+  /imu                                         399.4    0.00      13       -
+
+[   666s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      32     1.1
+  /imu                                         399.2    0.00      12       -
+
+[   671s] phase=combined  total 13.9 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      29     1.3
+  /imu                                         399.3    0.00      12       -
+
+[   676s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      29     1.0
+  /imu                                         398.5    0.00      12       -
+
+[   681s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      27     1.1
+  /imu                                         399.3    0.00      11       -
+
+[   686s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.1
+  /imu                                         397.4    0.00      13       -
+
+[   691s] phase=combined  total 13.9 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.95      30     1.1
+  /imu                                         398.4    0.00      15       -
+
+[   696s] phase=combined  total 14.0 MB/s  sensor_load busy 17%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.4
+  /imu                                         396.8    0.00      13       -
+
+[   701s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      30     1.2
+  /imu                                         398.2    0.00      13       -
+
+[   706s] phase=combined  total 13.9 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.92      34     1.1
+  /imu                                         399.8    0.00      16       -
+
+[   711s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      32     1.1
+  /imu                                         398.7    0.00      11       -
+
+[   716s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      32     1.3
+  /imu                                         396.7    0.00      11       -
+
+[   721s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.2
+  /imu                                         399.5    0.00      11       -
+
+[   726s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.7   13.99      32     1.2
+  /imu                                         398.3    0.00      11       -
+
+[   731s] phase=combined  total 13.9 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      29     1.3
+  /imu                                         400.1    0.00      15       -
+
+[   736s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.00      30     1.1
+  /imu                                         399.5    0.00      12       -
+
+[   741s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      28     1.2
+  /imu                                         398.8    0.00      11       -
+
+[   746s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.3
+  /imu                                         398.4    0.00      12       -
+
+[   751s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      31     1.2
+  /imu                                         398.5    0.00      13       -
+
+[   756s] phase=combined  total 13.9 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.95      32     1.1
+  /imu                                         398.4    0.00      22       -
+
+[   761s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      31     1.3
+  /imu                                         397.0    0.00      15       -
+
+[   766s] phase=combined  total 13.9 MB/s  sensor_load busy 19%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      30     1.8
+  /imu                                         397.7    0.00      11       -
+
+[   771s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      32     1.1
+  /imu                                         399.0    0.00      11       -
+
+[   776s] phase=combined  total 13.9 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.92      36     1.3
+  /imu                                         397.2    0.00      16       -
+
+[   781s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      29     1.2
+  /imu                                         398.4    0.00      11       -
+
+[   786s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      32     1.3
+  /imu                                         397.4    0.00      11       -
+
+[   791s] phase=combined  total 13.9 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.94      29     1.0
+  /imu                                         399.0    0.00      14       -
+
+[   796s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      31     1.0
+  /imu                                         399.2    0.00      12       -
+
+[   801s] phase=combined  total 13.9 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      31     1.3
+  /imu                                         398.9    0.00      12       -
+
+[   806s] phase=combined  total 14.0 MB/s  sensor_load busy 28%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      30     1.8
+  /imu                                         398.3    0.00      12       -
+
+[   811s] phase=combined  total 14.0 MB/s  sensor_load busy 27%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      31     2.1
+  /imu                                         398.6    0.00      12       -
+
+[   816s] phase=combined  total 14.0 MB/s  sensor_load busy 16%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      31     1.2
+  /imu                                         398.8    0.00      15       -
+
+[   821s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.95      29     1.0
+  /imu                                         399.1    0.00      11       -
+
+[   826s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      31     1.1
+  /imu                                         399.1    0.00      11       -
+
+[   831s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      29     1.1
+  /imu                                         397.0    0.00      11       -
+
+[   836s] phase=combined  total 13.9 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      40     1.4
+  /imu                                         398.1    0.00      22       -
+
+[   841s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      32     1.3
+  /imu                                         399.4    0.00      12       -
+
+[   846s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      28     1.0
+  /imu                                         399.2    0.00      12       -
+
+[   851s] phase=combined  total 13.9 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.94      31     1.0
+  /imu                                         398.5    0.00      12       -
+
+[   856s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      32     1.2
+  /imu                                         398.9    0.00      13       -
+
+[   861s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.2
+  /imu                                         398.4    0.00      14       -
+
+[   866s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.8   14.01      30     1.0
+  /imu                                         399.0    0.00      14       -
+
+[   871s] phase=combined  total 13.9 MB/s  sensor_load busy 12%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.94      31     1.0
+  /imu                                         397.3    0.00      13       -
+
+[   876s] phase=combined  total 14.0 MB/s  sensor_load busy 13%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      32     0.8
+  /imu                                         397.9    0.00      14       -
+
+[   881s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.7   14.00      30     1.0
+  /imu                                         397.9    0.00      13       -
+
+[   886s] phase=combined  total 14.0 MB/s  sensor_load busy 12%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.5   13.95      31     1.2
+  /imu                                         398.7    0.00      12       -
+
+[   891s] phase=combined  total 14.0 MB/s  sensor_load busy 14%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      29     1.2
+  /imu                                         397.4    0.00      12       -
+
+[   896s] phase=combined  total 14.0 MB/s  sensor_load busy 15%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      30     1.2
+  /imu                                         399.1    0.00      12       -
+
+[   901s] phase=combined  total 14.0 MB/s  sensor_load busy 17%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.95      32     1.4
+  /imu                                         398.6    0.00      12       -
+
+[   906s] phase=combined  total 14.0 MB/s  sensor_load busy 23%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.6   13.96      27     0.9
+  /imu                                         400.1    0.00       9       -
+
+[   908s] phase=combined  total 13.9 MB/s  sensor_load busy 28%
+  topic                                           Hz    MB/s  gap ms  lat ms
+  /image                                        60.4   13.91      25     1.0
+  /imu                                         400.1    0.00       9       -

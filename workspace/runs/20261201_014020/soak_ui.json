@@ -1,0 +1,24 @@
+{
+ "run": "20261201_014020",
+ "pid": 257991,
+ "command": "./run_soak.sh --phases memory --out runs/20261201_014020",
+ "phases": [
+  "memory"
+ ],
+ "blocks": [
+  [
+   "memory",
+   300
+  ]
+ ],
+ "reserve_gb": 4,
+ "sensor_test": false,
+ "cpu_cores": null,
+ "started": 1796089220.9,
+ "finished": 1796089354.2,
+ "exit_code": 130,
+ "stopped": true,
+ "oom_kill_count_start": 8,
+ "oom_kill_count_end": 8,
+ "oom_kills": []
+}

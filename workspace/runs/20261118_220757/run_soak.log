@@ -1,0 +1,142 @@
+ROS 2 / booster_interface not available (No module named 'booster_interface'); logging system.csv only.
+Logging to runs/20261118_220757   cores: 14   thermal zones: 5   GPU source: nvidia-smi   robot: no
+
+=================== phase: baseline  (60 s) ===================
+
+=================== phase: cpu  (150 s) ===================
++ stress-ng --cpu 14 --cpu-method matrixprod --cpu-load 100 --timeout 150s --metrics-brief
+stress-ng: info:  [977] setting to a 2 mins, 30 secs run per stressor
+stress-ng: info:  [977] dispatching hogs: 14 cpu
+stress-ng: metrc: [977] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [977]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [977] cpu              171348    150.03   2068.66      0.09      1142.13          82.83
+stress-ng: info:  [977] skipped: 0
+stress-ng: info:  [977] passed: 14: cpu (14)
+stress-ng: info:  [977] failed: 0
+stress-ng: info:  [977] metrics untrustworthy: 0
+stress-ng: info:  [977] successful run completed in 2 mins, 30.07 secs
+
+=================== phase: memory  (150 s) ===================
+Memory: 122292 MB free, filling 118196 MB with 4 workers, leaving 4 GB.
++ stress-ng --vm 1 --vm-bytes 29549m --vm-keep --oomable --timeout 150s
++ stress-ng --vm 1 --vm-bytes 29549m --vm-keep --oomable --timeout 150s
++ stress-ng --vm 1 --vm-bytes 29549m --vm-keep --oomable --timeout 150s
++ stress-ng --vm 1 --vm-bytes 29549m --vm-keep --oomable --timeout 150s
+stress-ng: info:  [1408] setting to a 2 mins, 30 secs run per stressor
+stress-ng: info:  [1409] setting to a 2 mins, 30 secs run per stressor
+stress-ng: info:  [1411] setting to a 2 mins, 30 secs run per stressor
+stress-ng: info:  [1410] setting to a 2 mins, 30 secs run per stressor
+stress-ng: info:  [1408] dispatching hogs: 1 vm
+stress-ng: info:  [1409] dispatching hogs: 1 vm
+stress-ng: info:  [1411] dispatching hogs: 1 vm
+stress-ng: info:  [1410] dispatching hogs: 1 vm
+stress-ng: info:  [1409] skipped: 0
+stress-ng: info:  [1409] passed: 1: vm (1)
+stress-ng: info:  [1409] failed: 0
+stress-ng: info:  [1409] metrics untrustworthy: 0
+stress-ng: info:  [1409] successful run completed in 2 mins, 30.08 secs
+stress-ng: info:  [1408] skipped: 0
+stress-ng: info:  [1408] passed: 1: vm (1)
+stress-ng: info:  [1408] failed: 0
+stress-ng: info:  [1408] metrics untrustworthy: 0
+stress-ng: info:  [1408] successful run completed in 2 mins, 30.08 secs
+stress-ng: info:  [1411] skipped: 0
+stress-ng: info:  [1411] passed: 1: vm (1)
+stress-ng: info:  [1411] failed: 0
+stress-ng: info:  [1411] metrics untrustworthy: 0
+stress-ng: info:  [1411] successful run completed in 2 mins, 30.08 secs
+stress-ng: info:  [1410] skipped: 0
+stress-ng: info:  [1410] passed: 1: vm (1)
+stress-ng: info:  [1410] failed: 0
+stress-ng: info:  [1410] metrics untrustworthy: 0
+stress-ng: info:  [1410] successful run completed in 2 mins, 31.62 secs
+
+=================== phase: gpu  (150 s) ===================
+GPU: NVIDIA Thor
+Holding 4.0 GiB. Matrix 4096x4096, conv input 8x32x256x256. Running 150 s.
+[     5s]    325.8 it/s    100% of peak
+[    10s]    344.5 it/s    100% of peak
+[    15s]    344.8 it/s    100% of peak
+[    20s]    346.5 it/s    100% of peak
+[    25s]    347.4 it/s    100% of peak
+[    30s]    345.3 it/s     99% of peak
+[    35s]    345.2 it/s     99% of peak
+[    40s]    345.4 it/s     99% of peak
+[    45s]    345.4 it/s     99% of peak
+[    50s]    345.8 it/s    100% of peak
+[    55s]    345.8 it/s    100% of peak
+[    60s]    344.9 it/s     99% of peak
+[    65s]    346.5 it/s    100% of peak
+[    70s]    352.7 it/s    100% of peak
+[    75s]    352.8 it/s    100% of peak
+[    80s]    352.8 it/s    100% of peak
+[    85s]    348.8 it/s     99% of peak
+[    90s]    345.0 it/s     98% of peak
+[    95s]    344.9 it/s     98% of peak
+[   100s]    344.6 it/s     98% of peak
+[   105s]    351.3 it/s    100% of peak
+[   110s]    348.0 it/s     99% of peak
+[   115s]    344.5 it/s     98% of peak
+[   120s]    344.9 it/s     98% of peak
+[   125s]    345.1 it/s     98% of peak
+[   130s]    345.0 it/s     98% of peak
+[   135s]    344.3 it/s     98% of peak
+[   140s]    345.0 it/s     98% of peak
+[   145s]    344.6 it/s     98% of peak
+GPU load finished.
+
+=================== phase: sensors  (150 s) ===================
+No sensor-type topics found.
+Other topics on the graph (add with --include REGEX or --all):
+WARNING: sensors ended with exit code 1
+
+=================== phase: starting  (about 20 s) ===================
+
+=================== phase: combined  (450 s) ===================
++ stress-ng --cpu 14 --cpu-method matrixprod --cpu-load 100 --timeout 450s --metrics-brief
+Memory: 117090 MB free, filling 112994 MB with 4 workers, leaving 4 GB.
++ stress-ng --vm 1 --vm-bytes 28248m --vm-keep --oomable --timeout 450s
++ stress-ng --vm 1 --vm-bytes 28248m --vm-keep --oomable --timeout 450s
++ stress-ng --vm 1 --vm-bytes 28248m --vm-keep --oomable --timeout 450s
++ stress-ng --vm 1 --vm-bytes 28248m --vm-keep --oomable --timeout 450s
+stress-ng: info:  [2386] setting to a 7 mins, 30 secs run per stressor
+stress-ng: info:  [2389] setting to a 7 mins, 30 secs run per stressor
+stress-ng: info:  [2390] setting to a 7 mins, 30 secs run per stressor
+stress-ng: info:  [2391] setting to a 7 mins, 30 secs run per stressor
+stress-ng: info:  [2392] setting to a 7 mins, 30 secs run per stressor
+stress-ng: info:  [2386] dispatching hogs: 14 cpu
+stress-ng: info:  [2389] dispatching hogs: 1 vm
+stress-ng: info:  [2392] dispatching hogs: 1 vm
+stress-ng: info:  [2390] dispatching hogs: 1 vm
+stress-ng: info:  [2391] dispatching hogs: 1 vm
+
+Interrupted: stopping every load.
+Logger stopped after 786 s.
+stress-ng: info:  [2391] skipped: 0
+stress-ng: info:  [2391] passed: 0
+stress-ng: info:  [2391] failed: 0
+stress-ng: info:  [2391] metrics untrustworthy: 0
+stress-ng: info:  [2391] successful run completed in 4 mins, 12.92 secs
+stress-ng: info:  [2389] skipped: 0
+stress-ng: info:  [2389] passed: 0
+stress-ng: info:  [2389] failed: 0
+stress-ng: info:  [2389] metrics untrustworthy: 0
+stress-ng: info:  [2389] successful run completed in 4 mins, 12.93 secs
+stress-ng: metrc: [2386] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [2386]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [2386] cpu              180284    252.91   2668.31      0.49       712.84          67.55
+stress-ng: info:  [2386] skipped: 0
+stress-ng: info:  [2386] passed: 0
+stress-ng: info:  [2386] failed: 0
+stress-ng: info:  [2386] metrics untrustworthy: 0
+stress-ng: info:  [2386] successful run completed in 4 mins, 13.00 secs
+stress-ng: info:  [2392] skipped: 0
+stress-ng: info:  [2392] passed: 0
+stress-ng: info:  [2392] failed: 0
+stress-ng: info:  [2392] metrics untrustworthy: 0
+stress-ng: info:  [2392] successful run completed in 4 mins, 13.36 secs
+stress-ng: info:  [2390] skipped: 0
+stress-ng: info:  [2390] passed: 0
+stress-ng: info:  [2390] failed: 0
+stress-ng: info:  [2390] metrics untrustworthy: 0
+stress-ng: info:  [2390] successful run completed in 4 mins, 13.36 secs

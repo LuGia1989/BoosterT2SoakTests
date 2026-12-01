@@ -1,0 +1,34 @@
+{
+ "run": "20261129_225548",
+ "pid": 78545,
+ "command": "./run_soak.sh --phases 'baseline gpu cooldown' --baseline-minutes 1 --gpu-minutes 360 --cooldown-minutes 1 --out runs/20261129_225548",
+ "phases": [
+  "baseline",
+  "gpu",
+  "cooldown"
+ ],
+ "blocks": [
+  [
+   "baseline",
+   60
+  ],
+  [
+   "gpu",
+   21600
+  ],
+  [
+   "cooldown",
+   60
+  ]
+ ],
+ "reserve_gb": 4,
+ "sensor_test": false,
+ "cpu_cores": null,
+ "started": 1795992948.8,
+ "finished": 1796014676.5,
+ "exit_code": 3,
+ "stopped": false,
+ "oom_kill_count_start": 7,
+ "oom_kill_count_end": 7,
+ "oom_kills": []
+}

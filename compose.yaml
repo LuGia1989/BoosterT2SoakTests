@@ -1,0 +1,42 @@
+# Builds and runs 'ros2-thermal', the single container for the T2 thermal stress
+# test: ROS 2 Jazzy + PyTorch/CUDA + stress-ng (see Dockerfile). It replaces the
+# separate thor-ros2 and docker-run-pytorch-cuda.sh containers.
+#
+#   ./start.sh                         # or: docker compose up -d --build
+#   docker exec -it ros2-thermal bash
+#
+# ./workspace on the host is /workspace in the container, the working directory:
+#   ./compute_stress.sh --cpu-only --cpu-load 50 --duration 60
+#   python3 gpu_burn.py --duration 60 --size 2048 --mem-gb 1
+#   python3 sensor_load.py --list
+services:
+  ros2-thermal:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ros2-thermal:jazzy
+    container_name: ros2-thermal
+    runtime: nvidia           # GPU access, as --runtime=nvidia in docker-run-pytorch-cuda.sh
+    network_mode: host        # ROS 2 / DDS discovery on the host's network
+    ipc: host                 # DDS shared-memory transport and PyTorch shared memory
+    init: true                # reaps orphaned stress-ng workers; lets `docker stop` act at once
+    stdin_open: true
+    tty: true
+    environment:
+      ROS_DOMAIN_ID: "42"
+      # Jazzy's form of ROS_LOCALHOST_ONLY=0 (that variable is deprecated in Jazzy and
+      # prints a warning at every node start): discover nodes on the whole subnet.
+      ROS_AUTOMATIC_DISCOVERY_RANGE: SUBNET
+    volumes:
+      - ./workspace:/workspace
+      # Jetson's tegrastats from the host (it needs only the C library), so it also runs
+      # in the container, and telemetry_logger.py saves its output to tegrastats.log.
+      - type: bind
+        source: /usr/bin/tegrastats
+        target: /usr/bin/tegrastats
+        read_only: true
+        bind:
+          create_host_path: false   # on a machine without it, fail instead of creating a directory
+    working_dir: /workspace
+    command: ["sleep", "infinity"]
+    restart: unless-stopped

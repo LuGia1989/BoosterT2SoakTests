@@ -1,0 +1,44 @@
+{
+ "run": "20261129_165107",
+ "pid": 56969,
+ "command": "./run_soak.sh --phases 'baseline combined cooldown' --no-sensors --out runs/20261129_165107",
+ "phases": [
+  "baseline",
+  "combined",
+  "cooldown"
+ ],
+ "blocks": [
+  [
+   "baseline",
+   120
+  ],
+  [
+   "starting",
+   12
+  ],
+  [
+   "combined",
+   900
+  ],
+  [
+   "cooldown",
+   180
+  ]
+ ],
+ "reserve_gb": 4,
+ "sensor_test": false,
+ "cpu_cores": null,
+ "started": 1795971067.7,
+ "finished": 1795972286.8,
+ "exit_code": 1,
+ "stopped": false,
+ "oom_kill_count_start": 6,
+ "oom_kill_count_end": 7,
+ "oom_kills": [
+  {
+   "t": 1795971640.2,
+   "count": 1,
+   "phase": "combined"
+  }
+ ]
+}

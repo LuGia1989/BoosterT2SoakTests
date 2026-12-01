@@ -1,0 +1,27 @@
+{
+ "run": "20261117_152156_tinh-1117",
+ "pid": 16730,
+ "command": "./run_soak.sh --phases combined --combined 60 --out runs/20261117_152156_tinh-1117",
+ "phases": [
+  "combined"
+ ],
+ "blocks": [
+  [
+   "starting",
+   12
+  ],
+  [
+   "combined",
+   60
+  ]
+ ],
+ "scale": 1,
+ "reserve_gb": 4,
+ "started": 1794928916.3,
+ "finished": 1794928995.2,
+ "exit_code": 3,
+ "stopped": false,
+ "oom_kill_count_start": 1,
+ "oom_kill_count_end": 1,
+ "oom_kills": []
+}

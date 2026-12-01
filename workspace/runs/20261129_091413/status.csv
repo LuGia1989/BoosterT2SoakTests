@@ -1,4 +1,0 @@
-phase,load,result,detail
-combined,sensors,off,left out with --no-sensors (T2 All tests off)
-combined,cpu+memory,ok,0
-combined,gpu,ok,0

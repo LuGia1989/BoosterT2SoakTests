@@ -8,8 +8,9 @@
 #   ./run_soak.sh --with-joints           # pauses before the combined phase so you can
 #                                         # start joint_sweep.py in a second terminal
 #   ./run_soak.sh --phases "baseline combined cooldown"
-#   ./run_soak.sh --no-sensors            # no sensor test: no sensors phase, and combined runs
-#                                         # without the sensor load (the page's "T2 All tests" off)
+#   ./run_soak.sh --no-sensors            # no sensor test: no sensors phase, combined runs without
+#                                         # the sensor load, and analyze.py does not check robot
+#                                         # telemetry (the page's "T2 All tests" off)
 #   ./run_soak.sh --cpu-cores 4           # the cpu phase loads 4 cores instead of every core
 #
 # ROBOT ON THE HOIST, FEET CLEAR OF THE FLOOR, for every phase of this script.
@@ -111,13 +112,14 @@ if (( ! SENSORS )); then
   for p in $PHASES; do [[ $p == sensors ]] || kept+="$p "; done
   [[ -n ${kept// /} ]] || { echo "--no-sensors leaves no phase to run" >&2; exit 1; }
   PHASES=$kept
-  echo "NOTE: --no-sensors: no sensor test, so no sensors phase and no sensor load in combined."
+  echo "NOTE: --no-sensors: no sensor test (no sensors phase, no sensor load in combined), and robot telemetry is not checked."
 fi
 
 OUT=${OUT:-$HERE/runs/$(date +%Y%m%d_%H%M%S)}
 mkdir -p "$OUT"
 echo "t,phase" > "$OUT/phases.csv"
 echo "phase,load,result,detail" > "$OUT/status.csv"
+(( SENSORS )) || echo "off" > "$OUT/sensor_test.txt"     # analyze.py then does not expect the robot
 
 HAVE_STRESS=1
 command -v stress-ng >/dev/null || HAVE_STRESS=0

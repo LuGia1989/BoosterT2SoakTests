@@ -1,0 +1,40 @@
+ROS 2 / booster_interface not available (No module named 'booster_interface'); logging system.csv only.
+Logging to runs/20261202_164800   cores: 14   thermal zones: 5   GPU source: nvidia-smi   robot: no
+
+=================== phase: memory  (21600 s) ===================
+Memory: 121618 MB free, filling 117522 MB with 4 workers, leaving 4 GB.
++ stress-ng --vm 1 --vm-bytes 29380m --vm-keep --oomable --timeout 21600s
++ stress-ng --vm 1 --vm-bytes 29380m --vm-keep --oomable --timeout 21600s
++ stress-ng --vm 1 --vm-bytes 29380m --vm-keep --oomable --timeout 21600s
++ stress-ng --vm 1 --vm-bytes 29380m --vm-keep --oomable --timeout 21600s
+stress-ng: info:  [488314] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [488316] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [488317] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [488315] setting to a 6 hours, 0 secs run per stressor
+stress-ng: info:  [488314] dispatching hogs: 1 vm
+stress-ng: info:  [488316] dispatching hogs: 1 vm
+stress-ng: info:  [488315] dispatching hogs: 1 vm
+stress-ng: info:  [488317] dispatching hogs: 1 vm
+
+Interrupted: stopping every load.
+Logger stopped after 174 s.
+stress-ng: info:  [488315] skipped: 0
+stress-ng: info:  [488316] skipped: 0
+stress-ng: info:  [488315] passed: 0
+stress-ng: info:  [488316] passed: 0
+stress-ng: info:  [488315] failed: 0
+stress-ng: info:  [488316] failed: 0
+stress-ng: info:  [488315] metrics untrustworthy: 0
+stress-ng: info:  [488316] metrics untrustworthy: 0
+stress-ng: info:  [488315] successful run completed in 2 mins, 51.24 secs
+stress-ng: info:  [488316] successful run completed in 2 mins, 51.24 secs
+stress-ng: info:  [488317] skipped: 0
+stress-ng: info:  [488317] passed: 0
+stress-ng: info:  [488317] failed: 0
+stress-ng: info:  [488317] metrics untrustworthy: 0
+stress-ng: info:  [488317] successful run completed in 2 mins, 51.24 secs
+stress-ng: info:  [488314] skipped: 0
+stress-ng: info:  [488314] passed: 0
+stress-ng: info:  [488314] failed: 0
+stress-ng: info:  [488314] metrics untrustworthy: 0
+stress-ng: info:  [488314] successful run completed in 2 mins, 51.24 secs

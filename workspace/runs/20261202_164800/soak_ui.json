@@ -1,0 +1,29 @@
+{
+ "run": "20261202_164800",
+ "pid": 488218,
+ "command": "./run_soak.sh --phases 'memory cooldown' --memory-minutes 360 --cooldown-minutes 5 --out runs/20261202_164800",
+ "phases": [
+  "memory",
+  "cooldown"
+ ],
+ "blocks": [
+  [
+   "memory",
+   21600
+  ],
+  [
+   "cooldown",
+   300
+  ]
+ ],
+ "reserve_gb": 4,
+ "sensor_test": false,
+ "cpu_cores": null,
+ "started": 1796230081.0,
+ "finished": 1796230257.5,
+ "exit_code": 130,
+ "stopped": true,
+ "oom_kill_count_start": 8,
+ "oom_kill_count_end": 8,
+ "oom_kills": []
+}

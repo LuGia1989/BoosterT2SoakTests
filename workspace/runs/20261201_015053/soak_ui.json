@@ -29,10 +29,10 @@
  "sensor_test": false,
  "cpu_cores": null,
  "started": 1796089853.3,
- "finished": null,
- "exit_code": null,
+ "finished": 1796111707.8,
+ "exit_code": 1,
  "stopped": false,
  "oom_kill_count_start": 8,
- "oom_kill_count_end": null,
+ "oom_kill_count_end": 8,
  "oom_kills": []
 }

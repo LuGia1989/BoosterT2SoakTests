@@ -331,7 +331,7 @@ tbody tr:last-child > * { border-bottom: 0; }
         <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
         T2 All tests
       </label>
-      <span id="sensor-test-note" class="hint small">On: the sensor test runs in the sensors phase, and with the other loads in combined.</span>
+      <span id="sensor-test-note" class="hint small">On: the sensor test runs in the sensors phase and with the other loads in combined, and robot telemetry is checked.</span>
     </div>
     <fieldset id="phase-list" class="phases"><legend class="sr-only">Phases</legend></fieldset>
     <div class="picks">
@@ -562,8 +562,8 @@ const minutesOf = secs => String(Math.round(secs * 100 / 60) / 100);
 const OLD_SERVER = 'soak_ui.py is older than this page, so it would not run the plan shown here. ' +
   'Restart it (Ctrl+C where it runs, then start it again), then reload this page.';
 const SENSOR_TEST_NOTE = {
-  on: 'On: the sensor test runs in the sensors phase, and with the other loads in combined.',
-  off: 'Off: no sensor test. The sensors phase is left out, and combined runs without the sensor load.',
+  on: 'On: the sensor test runs in the sensors phase and with the other loads in combined, and robot telemetry is checked.',
+  off: 'Off: no sensor test and no robot telemetry check. The sensors phase is left out, and combined runs without the sensor load.',
 };
 
 function buildForm() {
@@ -695,7 +695,7 @@ function renderPlan(plan) {
     $('#plan-total').textContent = `About ${fmt.dur(plan.total_secs)} in all, then analyze.py prints the results.` +
       (plan.sensor_ref ? ` Includes a ${fmt.dur(plan.sensor_ref)} sensors phase before combined: ` +
                          'the reference for the sensor rates under load.' : '') +
-      (plan.sensor_test ? '' : ' No sensor test: T2 All tests is off.') +
+      (plan.sensor_test ? '' : ' T2 All tests is off: no sensor test, and robot telemetry is not checked.') +
       (fewerCores(plan) ? ` The cpu phase loads ${plan.cpu_cores} of the ${plan.cpu_total} cores.` : '');
     $('#plan-cmd').textContent = plan.command_text;
     segbar($('#plan-bar'), plan.blocks.map(([name, secs]) => ({name, secs, done: 0})));
@@ -727,7 +727,7 @@ async function startSoak() {
   if (!plan || !plan.ok) return;
   const runs = plan.blocks.map(([name]) => name).filter(name => name !== 'starting');
   const ask = `Start a soak of about ${fmt.dur(plan.total_secs)}: ${runs.join(', ')}?\n\n` +
-    (plan.sensor_test ? '' : 'T2 All tests is off: no sensor test.\n\n') +
+    (plan.sensor_test ? '' : 'T2 All tests is off: no sensor test, and robot telemetry is not checked.\n\n') +
     (fewerCores(plan) ? `The cpu phase loads ${plan.cpu_cores} of the ${plan.cpu_total} cores.\n\n` : '') +
     'On the robot it must be on the hoist, feet clear of the floor, the whole time.';
   if (!confirm(ask)) return;

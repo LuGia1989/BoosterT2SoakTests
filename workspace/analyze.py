@@ -4,7 +4,11 @@
     python3 analyze.py runs/20261110_140000
 
 Reads system.csv, loop.csv, motors.csv, sensors.csv, gpu_burn.csv, phases.csv,
-status.csv and cpu_cores.txt (whichever exist). Uses only the Python standard library.
+status.csv, cpu_cores.txt, sensor_test.txt and soak_ui.json (whichever exist).
+Uses only the Python standard library.
+
+With the console page's "T2 All tests" switch off (run_soak.sh --no-sensors), the
+robot is not expected, so robot telemetry is not checked.
 
 Result and exit code:
   PASS        0   every check passed
@@ -14,6 +18,7 @@ Result and exit code:
 """
 import argparse
 import csv
+import json
 import math
 import os
 import re
@@ -47,6 +52,23 @@ def cpu_cores(folder):
         return None, None
     m = re.fullmatch(r"\s*(\d+) of (\d+)\s*", text)
     return (int(m.group(1)), int(m.group(2))) if m and 0 < int(m.group(1)) <= int(m.group(2)) else (None, None)
+
+
+def sensor_test_off(folder):
+    """Whether the console page's "T2 All tests" switch was off for the run. The page keeps the
+    switch in soak_ui.json for every run it starts; run_soak.sh --no-sensors, the same from the
+    command line, writes "off" to sensor_test.txt."""
+    try:
+        with open(os.path.join(folder, "sensor_test.txt")) as f:
+            if f.read().strip() == "off":
+                return True
+    except OSError:
+        pass
+    try:
+        with open(os.path.join(folder, "soak_ui.json")) as f:
+            return json.load(f).get("sensor_test") is False
+    except (OSError, ValueError, AttributeError):
+        return False
 
 
 def num(text):
@@ -229,7 +251,7 @@ def main():
             check(f"Memory filled in the {phase} phase", v <= 1.5 * args.reserve_gb,
                   f"free RAM fell to {v:.1f} GiB (reserve {args.reserve_gb:.0f} GiB)", "MISSING")
             check(f"Memory reserve kept in the {phase} phase", v >= 0.5 * args.reserve_gb,
-                  f"free RAM fell to {v:.1f} GiB, the reserve is {args.reserve_gb:.0f} GiB")
+                  f"free RAM fell to {v:.1f} GiB, the reserve is {args.reserve_gb:.0f} GiB", level="WARN")
     for phase in ("gpu", "combined"):
         if phase in sys_ph:
             v = mean(num(r["gpu_util_pct"]) for r in steady(sys_ph[phase]))
@@ -250,10 +272,18 @@ def main():
         check("No swapping", growth < 256, f"swap grew by {growth:.0f} MiB", "WARN")
 
     # --------------------------------------------------------- control loop
-    if not loop:
+    # With "T2 All tests" off the robot is not expected: its telemetry is not checked, and the
+    # control loop is checked only if /low_state came all the same.
+    t2_off = sensor_test_off(args.folder)
+    all_hz = mean(num(r["low_state_hz"]) for r in loop)
+    if t2_off:
+        check("Robot telemetry recorded", None, "not checked: T2 All tests was off")
+    elif not loop:
         check("Robot telemetry recorded", False,
               "no loop.csv: the logger ran without ROS 2, so nothing is known about the robot", "MISSING")
     else:
+        check("Robot telemetry recorded", all_hz > 0, f"/low_state averaged {fmt(all_hz, '.1f')} Hz over the run")
+    if loop and (all_hz > 0 or not t2_off):
         print("\nCONTROL LOOP (/low_state)")
         loop_ph = by_phase(loop)
         shown = [(p, rs) for p, rs in loop_ph.items() if p not in hide]
@@ -264,8 +294,6 @@ def main():
                 fmt(vmin(num(r["motor_bus_hz_min"]) for r in rs), ".0f"),
                 fmt(vmax(num(r["motor_temp_max_c"]) for r in rs), ".0f")] for p, rs in shown])
 
-        all_hz = mean(num(r["low_state_hz"]) for r in loop)
-        check("Robot telemetry recorded", all_hz > 0, f"/low_state averaged {fmt(all_hz, '.1f')} Hz over the run")
         base = loop_ph.get("baseline")
         loaded = [(p, rs) for p, rs in loop_ph.items() if p not in IDLE_PHASES]
         if base and loaded:

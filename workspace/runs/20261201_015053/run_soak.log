@@ -23,3 +23,58 @@ stress-ng: info:  [259035] dispatching hogs: 1 vm
 stress-ng: info:  [259036] dispatching hogs: 1 vm
 stress-ng: info:  [259032] dispatching hogs: 14 cpu
 stress-ng: info:  [259038] dispatching hogs: 1 vm
+stress-ng: info:  [259038] skipped: 0
+stress-ng: info:  [259038] passed: 1: vm (1)
+stress-ng: info:  [259038] failed: 0
+stress-ng: info:  [259038] metrics untrustworthy: 0
+stress-ng: info:  [259038] successful run completed in 6 hours, 0.07 secs
+stress-ng: metrc: [259032] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s
+stress-ng: metrc: [259032]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)
+stress-ng: metrc: [259032] cpu            18031835  21600.04 224183.67     85.33       834.81          80.40
+stress-ng: info:  [259032] skipped: 0
+stress-ng: info:  [259032] passed: 14: cpu (14)
+stress-ng: info:  [259032] failed: 0
+stress-ng: info:  [259032] metrics untrustworthy: 0
+stress-ng: info:  [259032] successful run completed in 6 hours, 0.08 secs
+stress-ng: info:  [259037] skipped: 0
+stress-ng: info:  [259037] passed: 1: vm (1)
+stress-ng: info:  [259037] failed: 0
+stress-ng: info:  [259037] metrics untrustworthy: 0
+stress-ng: info:  [259037] successful run completed in 6 hours, 0.08 secs
+stress-ng: info:  [259035] skipped: 0
+stress-ng: info:  [259035] passed: 1: vm (1)
+stress-ng: info:  [259035] failed: 0
+stress-ng: info:  [259035] metrics untrustworthy: 0
+stress-ng: info:  [259035] successful run completed in 6 hours, 0.09 secs
+stress-ng: info:  [259036] skipped: 0
+stress-ng: info:  [259036] passed: 1: vm (1)
+stress-ng: info:  [259036] failed: 0
+stress-ng: info:  [259036] metrics untrustworthy: 0
+stress-ng: info:  [259036] successful run completed in 6 hours, 0.83 secs
+
+=================== phase: cooldown  (180 s) ===================
+Logger stopped after 21852 s.
+
+Run folder: runs/20261201_015053
+
+COMPUTER
+phase     secs   CPU avg  idlest core  RAM used GiB (peak)  RAM free GiB (min)  GPU avg  temp max C  CPU freq min
+--------  -----  -------  -----------  -------------------  ------------------  -------  ----------  ------------
+baseline  60     1%       0%           3.8                  119.0               0%       47          -           
+combined  21602  100%     98%          119.3                3.5                 98%      89          100%        
+cooldown  180    0%       0%           3.8                  119.0               0%       79          -           
+
+CHECKS
+  [SKIP] Load ran: sensors in phase 'combined': left out with --no-sensors (T2 All tests off)
+  [PASS] CPU fully loaded in the combined phase: average 100% (target 95%)
+  [PASS] Memory filled in the combined phase: free RAM fell to 3.5 GiB (reserve 16 GiB)
+  [FAIL] Memory reserve kept in the combined phase: free RAM fell to 3.5 GiB, the reserve is 16 GiB
+  [PASS] GPU loaded in the combined phase: average 98% (target 90%)
+  [PASS] Computer temperature: peak 89 C (limit 95 C)
+  [PASS] No swapping: swap grew by 0 MiB
+  [MISSING] Robot telemetry recorded: no loop.csv: the logger ran without ROS 2, so nothing is known about the robot
+  [PASS] GPU throughput held (no thermal throttling): last windows at 97% of the best window in the combined phase
+
+RESULT: FAIL  (1 failed, 1 missing, 0 warnings, 1 skipped)
+
+Run folder: runs/20261201_015053

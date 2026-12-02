@@ -1,5 +1,0 @@
-phase,load,result,detail
-cpu,cpu,ok,0
-memory,memory,ok,0
-gpu,gpu,ok,0
-sensors,sensors,failed,1
